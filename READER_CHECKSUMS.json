@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "AmericanCallFullSurfaceMinimaxFactor/BlockBounds.lean",
@@ -947,15 +947,15 @@
     },
     {
       "path": "AmericanCallFullSurfaceMinimaxFactor/fidelity.json",
-      "source_sha256": "453f7652744ea0767b056727caebf209f7d2a30474abf1baadbff3611b077c75",
+      "source_sha256": "92239832de90da07b823f699d376f6a5d8f459b3e858c12b79eb37bb94a42c80",
       "source_lines": 453,
-      "reader_sha256": "99c998328233b0722f3a2c664dbf5408dd1f104824f126cceadad170ac6307ab",
+      "reader_sha256": "38318d1572f4491fa89db0f4a2d9243afb689e98e65747d43db784a7f132844d",
       "reader_lines": 436,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "AmericanCallFullSurfaceMinimaxFactor/receipt.json",
-      "source_sha256": "ee47fd39f6d1fa482a679bd2d53226fb75b10a5d69ca0de563d36807f62f5c1e",
+      "source_sha256": "a3ac79fe6f218eb035aa1c274ff32f31101114b72a542d46ce6aad1ef7c9f72b",
       "source_lines": 4478,
       "reader_sha256": "53b04d30191edf04f1866b725966c270e04db0731dac902e3a8122c8bb6bebdb",
       "reader_lines": 4070,
@@ -973,7 +973,7 @@
       "path": "README.md",
       "source_sha256": "253e8890113cb53f46768aaf2cc538b5e072e29c8224658e0700b4874e486d72",
       "source_lines": 136,
-      "reader_sha256": "7f6f7cedde7d1d109f54433b2b5ddbda77af6bb593e8fa06bb02c0453ba26415",
+      "reader_sha256": "e2f0dab1c02a152c35129ecf499e72744ec148b8e626c9f7f03093cae03c4fd4",
       "reader_lines": 138,
       "summary": "reader checksum note added"
     },

@@ -6,10 +6,10 @@
   "blocking_reds": 0,
   "scope": {
     "axiom_reports": 422,
-    "specification_definitions": 19,
+    "specification_definitions": 29,
     "compared_theorems": 7,
     "supporting": 415,
-    "note": "AmericanCallFullSurfaceMinimaxFactor/Verify.lean issues 422 standalone #print axioms queries covering the 7 compared theorems of Challenge.lean and 415 supporting declarations (47 Sanity theorems and 368 internal theorems and Prop-valued structure projections). The 19 specification definitions in Challenge.lean and Defs.lean (29 comparator definition and projection entries) and other value-level helper definitions do not have standalone #print axioms queries in Verify.lean, though any axioms they depend on are transitively checked by the 422 queried theorems."
+    "note": "AmericanCallFullSurfaceMinimaxFactor/Verify.lean runs #print axioms on 422 declarations: the 7 library theorems that prove the statements compared in Challenge.lean and 415 other declarations; apart from these queries the Comparator checked 29 specification definitions, the number in specification_definitions and in kernel_audit.spec_comparator_definitions_checked of receipt.json. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
   },
   "claims": [
     {
