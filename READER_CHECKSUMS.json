@@ -1,0 +1,997 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "files": [
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/BlockBounds.lean",
+      "source_sha256": "5e7abc019b87d6cf7914efd3c5fa9fa73cc14944994f0fa6eda2d37919c1cfaf",
+      "source_lines": 231,
+      "reader_sha256": "5e7abc019b87d6cf7914efd3c5fa9fa73cc14944994f0fa6eda2d37919c1cfaf",
+      "reader_lines": 231,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "e4a56409248c3350a1a40a0eccf836580ce9cfddde02cef6df97bfb9cf76cf58",
+      "dossier_code_sha256": "f86fa0946acf89a9606d0c7532ebdb81fbe0c5571b705293ec31aaafe7903428",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "mod_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/BlockSums.lean",
+      "source_sha256": "21a6552c4eab46975fd994a44e9c6e49d287747c4b5ab0a241aebec8c8705584",
+      "source_lines": 422,
+      "reader_sha256": "21a6552c4eab46975fd994a44e9c6e49d287747c4b5ab0a241aebec8c8705584",
+      "reader_lines": 422,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "48ca7b06ce70b9a417dfb80f7b5bb6a0b3328e76e661c35e80b5ec85f7870dd4",
+      "dossier_code_sha256": "b79a5df504a488409677e28ff8d282fb9298095c7d3a96447f434e3e5ab84328",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/Blocks.lean",
+      "source_sha256": "b303a20bf24d72869e2df609d9f511fcc11a18b3c295dcdd81cb91c3900413a8",
+      "source_lines": 503,
+      "reader_sha256": "b303a20bf24d72869e2df609d9f511fcc11a18b3c295dcdd81cb91c3900413a8",
+      "reader_lines": 503,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "520787ddbd62568f535bb31aa6b4733d661ba43add261f4a98d94058431298b9",
+      "dossier_code_sha256": "ccab1d4aa8e1ec585b22d75a830be29b6256c989246c3769bdb7199a33e12a86",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/Construction.lean",
+      "source_sha256": "45de87f6f24556e1a7d6529ce3edd2f0cb6a2d24ea0e9aed99dd9ace448e9445",
+      "source_lines": 132,
+      "reader_sha256": "45de87f6f24556e1a7d6529ce3edd2f0cb6a2d24ea0e9aed99dd9ace448e9445",
+      "reader_lines": 132,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c262b68085d822c5b8a4102b7db54992e17b44095afd276626839f4ccd633737",
+      "dossier_code_sha256": "9c879c4ada9669b648d6ad6520810ef47f0f5bd416e3ac1b6003f3c7e6a05b73",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/Curve.lean",
+      "source_sha256": "6dba219c68f1a45847d990bba2d859408bb7c46314ba4a41f34e07aab605f8fc",
+      "source_lines": 282,
+      "reader_sha256": "6dba219c68f1a45847d990bba2d859408bb7c46314ba4a41f34e07aab605f8fc",
+      "reader_lines": 282,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "4a384d1e336975801a44fc9f0a181699d244663171764711a8c26ccba66f1b4c",
+      "dossier_code_sha256": "379e21a99aac7519945209fac0c9ca8451abc0c9cdf163d3822225b371ffb7fe",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/DeepStrikeTails.lean",
+      "source_sha256": "d496c6b683cd7d23ccd5c9bf12b5239adc44b92b33adf0843e90274707375c0e",
+      "source_lines": 155,
+      "reader_sha256": "d496c6b683cd7d23ccd5c9bf12b5239adc44b92b33adf0843e90274707375c0e",
+      "reader_lines": 155,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "bb3addab3638e9bef2dad9eb945a965907c0549a29caafc395e374140f9742ac",
+      "dossier_code_sha256": "a8e543735b4301166eeeb0daf35603cbc058586de9eb507c3a0c11c04b8fcf89",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/LocalLimit.lean",
+      "source_sha256": "cb1ae76a92e16d3f6a7b278402ada5054e35eb10861a16e45118704375264359",
+      "source_lines": 536,
+      "reader_sha256": "cb1ae76a92e16d3f6a7b278402ada5054e35eb10861a16e45118704375264359",
+      "reader_lines": 536,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "92c8184c88dcc28a7fb7cb72e9a23cdacf9c093293c540173cd6bea371b11a61",
+      "dossier_code_sha256": "a351163fc161956033ead68c577396580af38ebc1dd9917203311a2d5198c4b6",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "mod_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/Main.lean",
+      "source_sha256": "43f5669bcc91e9b13d832b69d04a13ed7e3a33e92dcd6e5a4a1cbda6faefecb3",
+      "source_lines": 239,
+      "reader_sha256": "43f5669bcc91e9b13d832b69d04a13ed7e3a33e92dcd6e5a4a1cbda6faefecb3",
+      "reader_lines": 239,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a56574ee08ffe77a0b9092f275636bc601d30717a661f6e791fa6db3e0b438ad",
+      "dossier_code_sha256": "ca0294378416f981dfd0a2ac362b22514c2b96882b08b88d0c45c1db5849ad34",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/MillsRatio.lean",
+      "source_sha256": "2481bdc83a7bf1e7cf8acd373035456b75b396204c9a3a2c4a74d1e8e0124632",
+      "source_lines": 285,
+      "reader_sha256": "2481bdc83a7bf1e7cf8acd373035456b75b396204c9a3a2c4a74d1e8e0124632",
+      "reader_lines": 285,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "72133d2e2eb2f4f342d46c3ef4a2e077a7d0d050def472a80e24d32b5a5e2c86",
+      "dossier_code_sha256": "2cf73677b1e6cd7fbbfd60fa3c22d9f33c3454c57f9152d9d193a63259d79c1c",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/NoAttainment.lean",
+      "source_sha256": "00ede10998cd009d6330095513a02a460540b6d4a72aecd2a90fd26577d94df9",
+      "source_lines": 328,
+      "reader_sha256": "00ede10998cd009d6330095513a02a460540b6d4a72aecd2a90fd26577d94df9",
+      "reader_lines": 328,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f35afbdf249aa9500e4d9c70328dcae423a844e1994d2031a92c0650c6e7485f",
+      "dossier_code_sha256": "ade8e1a3a091de6dcf9db4cf71d17eb7c055b016deb657bb86458906f71d5c80",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/PayoffMartingale.lean",
+      "source_sha256": "c72ffe8f8a0d6cb13a39a045f2857a92f3249b08f8eee414adee0a6b6d9570b6",
+      "source_lines": 236,
+      "reader_sha256": "c72ffe8f8a0d6cb13a39a045f2857a92f3249b08f8eee414adee0a6b6d9570b6",
+      "reader_lines": 236,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "74473208310f9f348bab8ed9b53b94ab43f03d4b7a0c8042d5e3187185c6ac0d",
+      "dossier_code_sha256": "dcc7de3eee5452d6c16deadf3c41d7ed2723a6403cc92b2643b12c868ce51136",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/RightExercise.lean",
+      "source_sha256": "c1665b76e3f3a748254a7dcd05f9f88b484abc9fa4c7249ef8a03ffa7236d315",
+      "source_lines": 277,
+      "reader_sha256": "c1665b76e3f3a748254a7dcd05f9f88b484abc9fa4c7249ef8a03ffa7236d315",
+      "reader_lines": 277,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8f3c98f4ba416a8cdb159f9dc9d549cd583098325bfc7513b91c54b69526466c",
+      "dossier_code_sha256": "a16de370d20aa2fa5caa525399e581c1829f77cb37018b2a8a0e6945a2616ffc",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          180,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/RightLimits.lean",
+      "source_sha256": "8a4916f890a4bad6b47205c38d79c601ca1b6eb82bf07ae71726e916fa1cd718",
+      "source_lines": 264,
+      "reader_sha256": "8a4916f890a4bad6b47205c38d79c601ca1b6eb82bf07ae71726e916fa1cd718",
+      "reader_lines": 264,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "2fea34205fc9a6410d2f26ee2aaa60e9cc5e8176cc21f305f9a3700776516c52",
+      "dossier_code_sha256": "05ca69e4f8fe7075b4070d75e4d47a3cc1bec4e1eea10ea484da036da2b36c06",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/WalkMass.lean",
+      "source_sha256": "7f51e0c55e5e39a2ccf22304d5feb03c78b97a822cec036360b47f8d668ec519",
+      "source_lines": 386,
+      "reader_sha256": "7f51e0c55e5e39a2ccf22304d5feb03c78b97a822cec036360b47f8d668ec519",
+      "reader_lines": 386,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c5f72e36bc1411d16fd7d7f7c4700ee94d91af0cf14ec181c94f12bce0738718",
+      "dossier_code_sha256": "5d44f00ba7bedbf44a42041a3816bd73c55edaa84ae2dc9c8be3b9b3fc3d1ff3",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/WalkMoments.lean",
+      "source_sha256": "8b72dd9117d9933b7c9d51bc2a2ae1ca4c3cdb01b427399949ff9d27d70e3ef9",
+      "source_lines": 273,
+      "reader_sha256": "8b72dd9117d9933b7c9d51bc2a2ae1ca4c3cdb01b427399949ff9d27d70e3ef9",
+      "reader_lines": 273,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ce88d5f33175d375140ce9f4c29c341b690cb166e9a0a2c8c7b680f1622dacfe",
+      "dossier_code_sha256": "3a2b327b729eae4d9deaa06c899d63d201a1f88110adf78fc10db7cc730ada71",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/fidelity-packet-record.json",
+      "source_sha256": "07dfcfb966d6b804b87d85fa3dfe06cd1fafbd19526ff304aae7c6f648bc4952",
+      "source_lines": 152,
+      "reader_sha256": "3587f9776fd9ba99ccded83c8b7b4f6028feda0119f3b73d8d0ec9ec90924aba",
+      "reader_lines": 147,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/fidelity.json",
+      "source_sha256": "453f7652744ea0767b056727caebf209f7d2a30474abf1baadbff3611b077c75",
+      "source_lines": 453,
+      "reader_sha256": "99c998328233b0722f3a2c664dbf5408dd1f104824f126cceadad170ac6307ab",
+      "reader_lines": 436,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "AmericanCallFullSurfaceMinimaxFactor/receipt.json",
+      "source_sha256": "ee47fd39f6d1fa482a679bd2d53226fb75b10a5d69ca0de563d36807f62f5c1e",
+      "source_lines": 4478,
+      "reader_sha256": "53b04d30191edf04f1866b725966c270e04db0731dac902e3a8122c8bb6bebdb",
+      "reader_lines": 4070,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "978037e57115a73aa9729f40364c8c5a685df36693f3c03f3b93b65f31149aa3",
+      "source_lines": 10,
+      "reader_sha256": "47553c153c294ae2c5ad19edebb8a9120499484352fb71316ba828112f0a7a74",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "253e8890113cb53f46768aaf2cc538b5e072e29c8224658e0700b4874e486d72",
+      "source_lines": 136,
+      "reader_sha256": "7f6f7cedde7d1d109f54433b2b5ddbda77af6bb593e8fa06bb02c0453ba26415",
+      "reader_lines": 138,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "eac0e2787c73ad7c7f83e42b233bedc901c0ae8427da2c858919ff2918ab116d",
+      "source_lines": 407,
+      "reader_sha256": "dbd1946cfb7c79d824dc21effd49b0dd05c77d779f6f4973a5077fa9a844852d",
+      "reader_lines": 407,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "6f73778eef8fe95f83cfe42d738ce565c2b1047dfbf75f112885f0e56d121eba",
+      "source_lines": 97,
+      "reader_sha256": "bfe9de3b21bfa239962eb05038336ac2c3a2f41b43e7ce374eceb74fb24637a5",
+      "reader_lines": 99,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

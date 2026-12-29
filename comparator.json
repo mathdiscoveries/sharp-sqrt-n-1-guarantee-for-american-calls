@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+    "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time",
+    "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps",
+    "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths",
+    "AmericanCallFullSurfaceMinimaxFactor.equal_price_curve",
+    "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds",
+    "AmericanCallFullSurfaceMinimaxFactor.dividend_reduction"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

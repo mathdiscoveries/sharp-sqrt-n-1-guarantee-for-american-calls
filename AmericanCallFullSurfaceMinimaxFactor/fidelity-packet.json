@@ -1,0 +1,435 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "Ω",
+              "type": "Type u"
+            },
+            {
+              "binder": "explicit",
+              "name": "mΩ",
+              "type": "MeasurableSpace Ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "P",
+              "type": "MeasureTheory.Measure Ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "isProb",
+              "type": "MeasureTheory.IsProbabilityMeasure P"
+            },
+            {
+              "binder": "explicit",
+              "name": "filtration",
+              "type": "MeasureTheory.Filtration (↑(Set.Iic T)) mΩ",
+              "type_typed": "MeasureTheory.Filtration (↑(Set.Iic T) : Type) mΩ"
+            },
+            {
+              "binder": "explicit",
+              "name": "price",
+              "type": "↑(Set.Iic T) → Ω → ℝ",
+              "type_typed": "(↑(Set.Iic T) : Type) → Ω → ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "martingale",
+              "type": "MeasureTheory.Martingale price filtration P"
+            },
+            {
+              "binder": "explicit",
+              "name": "rightCts",
+              "type": "∀ (ω : Ω) (s : ↑(Set.Iic T)), ContinuousWithinAt (fun (r : ↑(Set.Iic T)) => price r ω) (Set.Ici s) s",
+              "type_typed": "∀ (ω : Ω) (s : (↑(Set.Iic T) : Type)), ContinuousWithinAt (fun (r : (↑(Set.Iic T) : Type)) => price r ω) (Set.Ici s) s"
+            },
+            {
+              "binder": "explicit",
+              "name": "law",
+              "type": "∀ (s : ↑(Set.Iic T)), ProbabilityTheory.HasLaw (price s) (AmericanCallFullSurfaceMinimaxFactor.bsLaw σ ↑s) P",
+              "type_typed": "∀ (s : (↑(Set.Iic T) : Type)), ProbabilityTheory.HasLaw (price s) (AmericanCallFullSurfaceMinimaxFactor.bsLaw σ (↑s : NNReal)) P"
+            }
+          ],
+          "name": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.mk",
+          "type": "{σ : ℝ} →\n  {T : NNReal} →\n    (Ω : Type u) →\n      (mΩ : MeasurableSpace Ω) →\n        (P : MeasureTheory.Measure Ω) →\n          MeasureTheory.IsProbabilityMeasure P →\n            (filtration : MeasureTheory.Filtration (↑(Set.Iic T)) mΩ) →\n              (price : ↑(Set.Iic T) → Ω → ℝ) →\n                MeasureTheory.Martingale price filtration P →\n                  (∀ (ω : Ω) (s : ↑(Set.Iic T)),\n                      ContinuousWithinAt (fun (r : ↑(Set.Iic T)) => price r ω) (Set.Ici s) s) →\n                    (∀ (s : ↑(Set.Iic T)),\n                        ProbabilityTheory.HasLaw (price s) (AmericanCallFullSurfaceMinimaxFactor.bsLaw σ ↑s) P) →\n                      AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "Ω",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.Ω",
+          "type": "Type u"
+        },
+        {
+          "binder": "explicit",
+          "name": "mΩ",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.mΩ",
+          "type": "MeasurableSpace Ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "P",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.P",
+          "type": "MeasureTheory.Measure Ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "isProb",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.isProb",
+          "type": "MeasureTheory.IsProbabilityMeasure P"
+        },
+        {
+          "binder": "explicit",
+          "name": "filtration",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.filtration",
+          "type": "MeasureTheory.Filtration (↑(Set.Iic T)) mΩ",
+          "type_typed": "MeasureTheory.Filtration (↑(Set.Iic T) : Type) mΩ"
+        },
+        {
+          "binder": "explicit",
+          "name": "price",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.price",
+          "type": "↑(Set.Iic T) → Ω → ℝ",
+          "type_typed": "(↑(Set.Iic T) : Type) → Ω → ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "martingale",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.martingale",
+          "type": "MeasureTheory.Martingale price filtration P"
+        },
+        {
+          "binder": "explicit",
+          "name": "rightCts",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.rightCts",
+          "type": "∀ (ω : Ω) (s : ↑(Set.Iic T)), ContinuousWithinAt (fun (r : ↑(Set.Iic T)) => price r ω) (Set.Ici s) s",
+          "type_typed": "∀ (ω : Ω) (s : (↑(Set.Iic T) : Type)), ContinuousWithinAt (fun (r : (↑(Set.Iic T) : Type)) => price r ω) (Set.Ici s) s"
+        },
+        {
+          "binder": "explicit",
+          "name": "law",
+          "projection": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.law",
+          "type": "∀ (s : ↑(Set.Iic T)), ProbabilityTheory.HasLaw (price s) (AmericanCallFullSurfaceMinimaxFactor.bsLaw σ ↑s) P",
+          "type_typed": "∀ (s : (↑(Set.Iic T) : Type)), ProbabilityTheory.HasLaw (price s) (AmericanCallFullSurfaceMinimaxFactor.bsLaw σ (↑s : NNReal)) P"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel",
+      "type": "ℝ → NNReal → Type (u + 1)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.value",
+      "type": "{σ : ℝ} →\n  {T : NNReal} →\n    {n : ℕ} →\n      AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T → (Fin (n + 1) → ↑(Set.Iic T)) → (Fin (n + 1) → ℝ) → ℝ",
+      "type_typed": "{σ : ℝ} →\n  {T : NNReal} →\n    {n : ℕ} →\n      AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T →\n        (Fin (n + 1) → (↑(Set.Iic T) : Type)) → (Fin (n + 1) → ℝ) → ℝ",
+      "value": "fun {σ : ℝ} {T : NNReal} {n : ℕ} (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)\n    (t : Fin (n + 1) → ↑(Set.Iic T)) (k : Fin (n + 1) → ℝ) =>\n  AmericanCallFullSurfaceMinimaxFactor.americanValue M.filtration M.P M.price t k",
+      "value_typed": "fun {σ : ℝ} {T : NNReal} {n : ℕ} (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)\n    (t : Fin (n + 1) → (↑(Set.Iic T) : Type)) (k : Fin (n + 1) → ℝ) =>\n  AmericanCallFullSurfaceMinimaxFactor.americanValue M.filtration M.P M.price t k"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmericanCallFullSurfaceMinimaxFactor.IsAdmissible.eq_1",
+          "statement": "∀ {n : ℕ} (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k = (0 < k 0 ∧ StrictMono k)"
+        }
+      ],
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.IsAdmissible",
+      "type": "{n : ℕ} → (Fin (n + 1) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (k : Fin (n + 1) → ℝ) => 0 < k 0 ∧ StrictMono k"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule",
+      "type": "{n : ℕ} → ((Fin (n + 1) → ℝ) → ℝ) → Prop",
+      "value": "fun {n : ℕ} (R : (Fin (n + 1) → ℝ) → ℝ) =>\n  ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → 0 < R k"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.IsExerciseRule",
+      "type": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    {T : NNReal} →\n      {n : ℕ} → MeasureTheory.Filtration (↑(Set.Iic T)) m → (Fin (n + 1) → ↑(Set.Iic T)) → (Ω → Fin (n + 1)) → Prop",
+      "type_typed": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    {T : NNReal} →\n      {n : ℕ} →\n        MeasureTheory.Filtration (↑(Set.Iic T) : Type) m →\n          (Fin (n + 1) → (↑(Set.Iic T) : Type)) → (Ω → Fin (n + 1)) → Prop",
+      "value": "fun {Ω : Type u} {m : MeasurableSpace Ω} {T : NNReal} {n : ℕ} (𝓕 : MeasureTheory.Filtration (↑(Set.Iic T)) m)\n    (t : Fin (n + 1) → ↑(Set.Iic T)) (ν : Ω → Fin (n + 1)) =>\n  MeasureTheory.IsStoppingTime 𝓕 fun (ω : Ω) => ↑(t (ν ω))",
+      "value_typed": "fun {Ω : Type u} {m : MeasurableSpace Ω} {T : NNReal} {n : ℕ} (𝓕 : MeasureTheory.Filtration (↑(Set.Iic T) : Type) m)\n    (t : Fin (n + 1) → (↑(Set.Iic T) : Type)) (ν : Ω → Fin (n + 1)) =>\n  MeasureTheory.IsStoppingTime 𝓕 fun (ω : Ω) => (↑(t (ν ω)) : WithTop (↑(Set.Iic T) : Type))"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.americanValue",
+      "type": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    {T : NNReal} →\n      {n : ℕ} →\n        MeasureTheory.Filtration (↑(Set.Iic T)) m →\n          MeasureTheory.Measure Ω → (↑(Set.Iic T) → Ω → ℝ) → (Fin (n + 1) → ↑(Set.Iic T)) → (Fin (n + 1) → ℝ) → ℝ",
+      "type_typed": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    {T : NNReal} →\n      {n : ℕ} →\n        MeasureTheory.Filtration (↑(Set.Iic T) : Type) m →\n          MeasureTheory.Measure Ω →\n            ((↑(Set.Iic T) : Type) → Ω → ℝ) → (Fin (n + 1) → (↑(Set.Iic T) : Type)) → (Fin (n + 1) → ℝ) → ℝ",
+      "value": "fun {Ω : Type u} {m : MeasurableSpace Ω} {T : NNReal} {n : ℕ} (𝓕 : MeasureTheory.Filtration (↑(Set.Iic T)) m)\n    (P : MeasureTheory.Measure Ω) (M : ↑(Set.Iic T) → Ω → ℝ) (t : Fin (n + 1) → ↑(Set.Iic T)) (k : Fin (n + 1) → ℝ) =>\n  sSup\n    {a : ℝ |\n      ∃ (ν : Ω → Fin (n + 1)),\n        AmericanCallFullSurfaceMinimaxFactor.IsExerciseRule 𝓕 t ν ∧\n          a = AmericanCallFullSurfaceMinimaxFactor.exerciseValue P M t k ν}",
+      "value_typed": "fun {Ω : Type u} {m : MeasurableSpace Ω} {T : NNReal} {n : ℕ} (𝓕 : MeasureTheory.Filtration (↑(Set.Iic T) : Type) m)\n    (P : MeasureTheory.Measure Ω) (M : (↑(Set.Iic T) : Type) → Ω → ℝ) (t : Fin (n + 1) → (↑(Set.Iic T) : Type))\n    (k : Fin (n + 1) → ℝ) =>\n  sSup\n    {a : ℝ |\n      ∃ (ν : Ω → Fin (n + 1)),\n        AmericanCallFullSurfaceMinimaxFactor.IsExerciseRule 𝓕 t ν ∧\n          a = AmericanCallFullSurfaceMinimaxFactor.exerciseValue P M t k ν}"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice",
+      "type": "{Ω : Type u} → ℝ → (NNReal → Ω → ℝ) → (T : NNReal) → ↑(Set.Iic T) → Ω → ℝ",
+      "type_typed": "{Ω : Type u} → ℝ → (NNReal → Ω → ℝ) → (T : NNReal) → (↑(Set.Iic T) : Type) → Ω → ℝ",
+      "value": "fun {Ω : Type u} (σ : ℝ) (W : NNReal → Ω → ℝ) (T : NNReal) (s : ↑(Set.Iic T)) (ω : Ω) =>\n  Real.exp (σ * W (↑s) ω - σ ^ 2 * ↑↑s / 2)",
+      "value_typed": "fun {Ω : Type u} (σ : ℝ) (W : NNReal → Ω → ℝ) (T : NNReal) (s : (↑(Set.Iic T) : Type)) (ω : Ω) =>\n  Real.exp (σ * W (↑s : NNReal) ω - σ ^ 2 * (↑(↑s : NNReal) : ℝ) / 2)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.blackScholesRule",
+      "type": "ℝ →\n  {T : NNReal} →\n    {n : ℕ} →\n      (Fin (n + 1) → ↑(Set.Iic T)) →\n        {Ω : Type u} →\n          {m : MeasurableSpace Ω} →\n            MeasureTheory.Measure Ω →\n              (W : NNReal → Ω → ℝ) → (∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)) → (Fin (n + 1) → ℝ) → ℝ",
+      "type_typed": "ℝ →\n  {T : NNReal} →\n    {n : ℕ} →\n      (Fin (n + 1) → (↑(Set.Iic T) : Type)) →\n        {Ω : Type u} →\n          {m : MeasurableSpace Ω} →\n            MeasureTheory.Measure Ω →\n              (W : NNReal → Ω → ℝ) → (∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)) → (Fin (n + 1) → ℝ) → ℝ",
+      "value": "fun (σ : ℝ) {T : NNReal} {n : ℕ} (t : Fin (n + 1) → ↑(Set.Iic T)) {Ω : Type u} {m : MeasurableSpace Ω}\n    (P : MeasureTheory.Measure Ω) (W : NNReal → Ω → ℝ) (hW : ∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s))\n    (k : Fin (n + 1) → ℝ) =>\n  AmericanCallFullSurfaceMinimaxFactor.americanValue (AmericanCallFullSurfaceMinimaxFactor.brownianFiltration W hW T) P\n    (AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice σ W T) t k",
+      "value_typed": "fun (σ : ℝ) {T : NNReal} {n : ℕ} (t : Fin (n + 1) → (↑(Set.Iic T) : Type)) {Ω : Type u} {m : MeasurableSpace Ω}\n    (P : MeasureTheory.Measure Ω) (W : NNReal → Ω → ℝ) (hW : ∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s))\n    (k : Fin (n + 1) → ℝ) =>\n  AmericanCallFullSurfaceMinimaxFactor.americanValue (AmericanCallFullSurfaceMinimaxFactor.brownianFiltration W hW T) P\n    (AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice σ W T) t k"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmericanCallFullSurfaceMinimaxFactor.brownianFiltration.eq_1",
+          "statement": "∀ {Ω : Type u} {m : MeasurableSpace Ω} (W : NNReal → Ω → ℝ) (hW : ∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)) (T : NNReal), AmericanCallFullSurfaceMinimaxFactor.brownianFiltration W hW T = MeasureTheory.Filtration.natural (fun (s : (↑(Set.Iic T) : Type)) => W (↑s : NNReal)) ⋯"
+        }
+      ],
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.brownianFiltration",
+      "type": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    (W : NNReal → Ω → ℝ) →\n      (∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)) →\n        (T : NNReal) → MeasureTheory.Filtration (↑(Set.Iic T)) m",
+      "type_typed": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    (W : NNReal → Ω → ℝ) →\n      (∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)) →\n        (T : NNReal) → MeasureTheory.Filtration (↑(Set.Iic T) : Type) m",
+      "value": "fun {Ω : Type u} {m : MeasurableSpace Ω} (W : NNReal → Ω → ℝ)\n    (hW : ∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)) (T : NNReal) =>\n  MeasureTheory.Filtration.natural (fun (s : ↑(Set.Iic T)) => W ↑s) ⋯",
+      "value_typed": "fun {Ω : Type u} {m : MeasurableSpace Ω} (W : NNReal → Ω → ℝ)\n    (hW : ∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)) (T : NNReal) =>\n  MeasureTheory.Filtration.natural (fun (s : (↑(Set.Iic T) : Type)) => W (↑s : NNReal)) ⋯"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.bsCall",
+      "type": "ℝ → NNReal → ℝ → ℝ",
+      "value": "fun (σ : ℝ) (s : NNReal) (x : ℝ) => ∫ (y : ℝ), max (y - x) 0 ∂AmericanCallFullSurfaceMinimaxFactor.bsLaw σ s"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmericanCallFullSurfaceMinimaxFactor.bsLaw.eq_1",
+          "statement": "∀ (σ : ℝ) (s : NNReal), AmericanCallFullSurfaceMinimaxFactor.bsLaw σ s = MeasureTheory.Measure.map (fun (x : ℝ) => Real.exp (σ * x - σ ^ 2 * (↑s : ℝ) / 2)) (ProbabilityTheory.gaussianReal 0 s)"
+        }
+      ],
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.bsLaw",
+      "type": "ℝ → NNReal → MeasureTheory.Measure ℝ",
+      "value": "fun (σ : ℝ) (s : NNReal) =>\n  MeasureTheory.Measure.map (fun (x : ℝ) => Real.exp (σ * x - σ ^ 2 * ↑s / 2)) (ProbabilityTheory.gaussianReal 0 s)",
+      "value_typed": "fun (σ : ℝ) (s : NNReal) =>\n  MeasureTheory.Measure.map (fun (x : ℝ) => Real.exp (σ * x - σ ^ 2 * (↑s : ℝ) / 2))\n    (ProbabilityTheory.gaussianReal 0 s)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.classC",
+      "type": "(σ : ℝ) → (T : NNReal) → Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)",
+      "value": "fun (σ : ℝ) (T : NNReal) =>\n  {M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T |\n    ∀ (ω : M.Ω), Continuous fun (s : ↑(Set.Iic T)) => M.price s ω}",
+      "value_typed": "fun (σ : ℝ) (T : NNReal) =>\n  {M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T |\n    ∀ (ω : M.Ω), Continuous fun (s : (↑(Set.Iic T) : Type)) => M.price s ω}"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.classJ",
+      "type": "(σ : ℝ) → (T : NNReal) → Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)",
+      "value": "fun (σ : ℝ) (T : NNReal) => Set.univ"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.effectiveStrike",
+      "type": "{n : ℕ} → ℝ → (Fin n → ℝ) → Fin (n + 1) → ℝ",
+      "value": "fun {n : ℕ} (K : ℝ) (d : Fin n → ℝ) (i : Fin (n + 1)) => K - AmericanCallFullSurfaceMinimaxFactor.remainingDividends d i"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.exerciseValue",
+      "type": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    {T : NNReal} →\n      {n : ℕ} →\n        MeasureTheory.Measure Ω →\n          (↑(Set.Iic T) → Ω → ℝ) → (Fin (n + 1) → ↑(Set.Iic T)) → (Fin (n + 1) → ℝ) → (Ω → Fin (n + 1)) → ℝ",
+      "type_typed": "{Ω : Type u} →\n  {m : MeasurableSpace Ω} →\n    {T : NNReal} →\n      {n : ℕ} →\n        MeasureTheory.Measure Ω →\n          ((↑(Set.Iic T) : Type) → Ω → ℝ) →\n            (Fin (n + 1) → (↑(Set.Iic T) : Type)) → (Fin (n + 1) → ℝ) → (Ω → Fin (n + 1)) → ℝ",
+      "value": "fun {Ω : Type u} {m : MeasurableSpace Ω} {T : NNReal} {n : ℕ} (P : MeasureTheory.Measure Ω) (M : ↑(Set.Iic T) → Ω → ℝ)\n    (t : Fin (n + 1) → ↑(Set.Iic T)) (k : Fin (n + 1) → ℝ) (ν : Ω → Fin (n + 1)) =>\n  ∫ (ω : Ω), max (M (t (ν ω)) ω - k (ν ω)) 0 ∂P",
+      "value_typed": "fun {Ω : Type u} {m : MeasurableSpace Ω} {T : NNReal} {n : ℕ} (P : MeasureTheory.Measure Ω)\n    (M : (↑(Set.Iic T) : Type) → Ω → ℝ) (t : Fin (n + 1) → (↑(Set.Iic T) : Type)) (k : Fin (n + 1) → ℝ)\n    (ν : Ω → Fin (n + 1)) =>\n  ∫ (ω : Ω), max (M (t (ν ω)) ω - k (ν ω)) 0 ∂P"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.remainingDividends",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin (n + 1) → ℝ",
+      "value": "fun {n : ℕ} (d : Fin n → ℝ) (i : Fin (n + 1)) => ∑ j : Fin n, if i ≤ j.castSucc then d j else 0"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule",
+      "type": "ℝ → {T : NNReal} → {n : ℕ} → (Fin (n + 1) → ↑(Set.Iic T)) → (Fin (n + 1) → ℝ) → ℝ",
+      "type_typed": "ℝ → {T : NNReal} → {n : ℕ} → (Fin (n + 1) → (↑(Set.Iic T) : Type)) → (Fin (n + 1) → ℝ) → ℝ",
+      "value": "fun (σ : ℝ) {T : NNReal} {n : ℕ} (t : Fin (n + 1) → ↑(Set.Iic T)) (k : Fin (n + 1) → ℝ) =>\n  √(∑ i : Fin (n + 1), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) ^ 2)",
+      "value_typed": "fun (σ : ℝ) {T : NNReal} {n : ℕ} (t : Fin (n + 1) → (↑(Set.Iic T) : Type)) (k : Fin (n + 1) → ℝ) =>\n  √(∑ i : Fin (n + 1), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i) ^ 2)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+      "type": "{σ : ℝ} →\n  {T : NNReal} →\n    Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T) → {n : ℕ} → (Fin (n + 1) → ↑(Set.Iic T)) → ENNReal",
+      "type_typed": "{σ : ℝ} →\n  {T : NNReal} →\n    Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T) →\n      {n : ℕ} → (Fin (n + 1) → (↑(Set.Iic T) : Type)) → ENNReal",
+      "value": "fun {σ : ℝ} {T : NNReal} (X : Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)) {n : ℕ}\n    (t : Fin (n + 1) → ↑(Set.Iic T)) =>\n  ⨆ (k : Fin (n + 1) → ℝ),\n    ⨆ (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k),\n      ⨆ M ∈ X, ⨆ M' ∈ X, ENNReal.ofReal (M.value t k / M'.value t k)",
+      "value_typed": "fun {σ : ℝ} {T : NNReal} (X : Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)) {n : ℕ}\n    (t : Fin (n + 1) → (↑(Set.Iic T) : Type)) =>\n  ⨆ (k : Fin (n + 1) → ℝ),\n    ⨆ (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k),\n      ⨆ M ∈ X, ⨆ M' ∈ X, ENNReal.ofReal (M.value t k / M'.value t k)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+      "type": "{σ : ℝ} →\n  {T : NNReal} →\n    {n : ℕ} →\n      Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T) →\n        (Fin (n + 1) → ↑(Set.Iic T)) → ((Fin (n + 1) → ℝ) → ℝ) → ENNReal",
+      "type_typed": "{σ : ℝ} →\n  {T : NNReal} →\n    {n : ℕ} →\n      Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T) →\n        (Fin (n + 1) → (↑(Set.Iic T) : Type)) → ((Fin (n + 1) → ℝ) → ℝ) → ENNReal",
+      "value": "fun {σ : ℝ} {T : NNReal} {n : ℕ} (X : Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T))\n    (t : Fin (n + 1) → ↑(Set.Iic T)) (R : (Fin (n + 1) → ℝ) → ℝ) =>\n  ⨆ (k : Fin (n + 1) → ℝ),\n    ⨆ (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k),\n      ⨆ M ∈ X, ENNReal.ofReal (max (R k / M.value t k) (M.value t k / R k))",
+      "value_typed": "fun {σ : ℝ} {T : NNReal} {n : ℕ} (X : Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T))\n    (t : Fin (n + 1) → (↑(Set.Iic T) : Type)) (R : (Fin (n + 1) → ℝ) → ℝ) =>\n  ⨆ (k : Fin (n + 1) → ℝ),\n    ⨆ (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k),\n      ⨆ M ∈ X, ENNReal.ofReal (max (R k / M.value t k) (M.value t k / R k))"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.americanValue",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsCall",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsLaw",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.exerciseValue",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps",
+      "statement": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)), StrictMono t → 0 < ↑(t 0) → ↑(t (Fin.last n)) = T → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) → ∀ (κ : ↑(Set.Iic T) → ℝ), (∀ (s : ↑(Set.Iic T)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) (κ s) = c) → ∃ M ∈ AmericanCallFullSurfaceMinimaxFactor.classJ σ T, (∀ (τ : M.Ω → ↑(Set.Iic T)), (MeasureTheory.IsStoppingTime M.filtration fun (ω : M.Ω) => ↑(τ ω)) → (∀ (ω : M.Ω), t 0 ≤ τ ω) → ∫ (ω : M.Ω), max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c) ∧ M.value t k = c",
+      "statement_sha256": "c1c1c3b961ea6ae5cac04e41ab3a00000a4149456dc0fda0b357475c3b9bf1c8",
+      "statement_typed": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → (↑(Set.Iic T) : Type)), StrictMono t → 0 < (↑(t 0) : NNReal) → (↑(t (Fin.last n)) : NNReal) = T → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i) = c) → ∀ (κ : (↑(Set.Iic T) : Type) → ℝ), (∀ (s : (↑(Set.Iic T) : Type)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s : NNReal) (κ s) = c) → ∃ M ∈ AmericanCallFullSurfaceMinimaxFactor.classJ σ T, (∀ (τ : M.Ω → (↑(Set.Iic T) : Type)), (MeasureTheory.IsStoppingTime M.filtration fun (ω : M.Ω) => (↑(τ ω) : WithTop (↑(Set.Iic T) : Type))) → (∀ (ω : M.Ω), t 0 ≤ τ ω) → ∫ (ω : M.Ω), max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c) ∧ M.value t k = c"
+    },
+    {
+      "name": "AmericanCallFullSurfaceMinimaxFactor.dividend_reduction",
+      "statement": "∀ (n : ℕ), (∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k ↔ ∃ (K : ℝ) (d : Fin n → ℝ), (∀ (j : Fin n), 0 < d j) ∧ 0 < AmericanCallFullSurfaceMinimaxFactor.effectiveStrike K d 0 ∧ k = AmericanCallFullSurfaceMinimaxFactor.effectiveStrike K d) ∧ ∀ (K : ℝ) (d : Fin n → ℝ) (i : Fin (n + 1)) (x : ℝ), max (x + AmericanCallFullSurfaceMinimaxFactor.remainingDividends d i - K) 0 = max (x - AmericanCallFullSurfaceMinimaxFactor.effectiveStrike K d i) 0",
+      "statement_sha256": "2611ac4548b3a08cb6f00b9279b11a7ec12673f5368a1ac3c82b609b1f62d928"
+    },
+    {
+      "name": "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds",
+      "statement": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)), StrictMono t → 0 < ↑(t 0) → ∀ (k : Fin (n + 1) → ℝ) (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T), (∀ (i : Fin (n + 1)), ∫ (ω : M.Ω), max (M.price (t i) ω - k i) 0 ∂M.P = AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i)) ∧ (∀ (i : Fin (n + 1)), 0 < AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i)) ∧ BddAbove {a : ℝ | ∃ (ν : M.Ω → Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.IsExerciseRule M.filtration t ν ∧ a = AmericanCallFullSurfaceMinimaxFactor.exerciseValue M.P M.price t k ν} ∧ (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) ≤ M.value t k) ∧ M.value t k ≤ ∑ i : Fin (n + 1), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i)",
+      "statement_sha256": "4208a7fca502b994d7cc4108780f39eca0578b5f698ad193aa132f63d34b1727",
+      "statement_typed": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ) (T : NNReal) (t : Fin (n + 1) → (↑(Set.Iic T) : Type)), StrictMono t → 0 < (↑(t 0) : NNReal) → ∀ (k : Fin (n + 1) → ℝ) (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T), (∀ (i : Fin (n + 1)), ∫ (ω : M.Ω), max (M.price (t i) ω - k i) 0 ∂M.P = AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i)) ∧ (∀ (i : Fin (n + 1)), 0 < AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i)) ∧ BddAbove {a : ℝ | ∃ (ν : M.Ω → Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.IsExerciseRule M.filtration t ν ∧ a = AmericanCallFullSurfaceMinimaxFactor.exerciseValue M.P M.price t k ν} ∧ (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i) ≤ M.value t k) ∧ M.value t k ≤ ∑ i : Fin (n + 1), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i)"
+    },
+    {
+      "name": "AmericanCallFullSurfaceMinimaxFactor.equal_price_curve",
+      "statement": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)), StrictMono t → 0 < ↑(t 0) → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) → (∀ (s : ↑(Set.Iic T)), t 0 ≤ s → ∃! x : ℝ, AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) x = c) ∧ ∀ (κ : ↑(Set.Iic T) → ℝ), (∀ (s : ↑(Set.Iic T)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) (κ s) = c) → ∀ (i : Fin (n + 1)), κ (t i) = k i",
+      "statement_sha256": "17f0a0daa2b65083b73bbc354a6382ca57238c6df9041b3a0dd77e91abe976c8",
+      "statement_typed": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ) (T : NNReal) (t : Fin (n + 1) → (↑(Set.Iic T) : Type)), StrictMono t → 0 < (↑(t 0) : NNReal) → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i) = c) → (∀ (s : (↑(Set.Iic T) : Type)), t 0 ≤ s → ∃! x : ℝ, AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s : NNReal) x = c) ∧ ∀ (κ : (↑(Set.Iic T) : Type) → ℝ), (∀ (s : (↑(Set.Iic T) : Type)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s : NNReal) (κ s) = c) → ∀ (i : Fin (n + 1)), κ (t i) = k i"
+    },
+    {
+      "name": "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time",
+      "statement": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)), StrictMono t → 0 < ↑(t 0) → ↑(t (Fin.last n)) = T → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) → ∀ (κ : ↑(Set.Iic T) → ℝ), (∀ (s : ↑(Set.Iic T)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) (κ s) = c) → ∀ (ε : ℝ), 0 < ε → ∃ M ∈ AmericanCallFullSurfaceMinimaxFactor.classC σ T, ∀ (τ : M.Ω → ↑(Set.Iic T)), (MeasureTheory.IsStoppingTime M.filtration fun (ω : M.Ω) => ↑(τ ω)) → (∀ (ω : M.Ω), t 0 ≤ τ ω) → MeasureTheory.Integrable (fun (ω : M.Ω) => max (M.price (τ ω) ω - κ (τ ω)) 0) M.P ∧ ∫ (ω : M.Ω), max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P ≤ c + ε",
+      "statement_sha256": "62372c3a499b94a0f7625d3818e0096d5bc6dfecb560b3beb0f68c987f50da92",
+      "statement_typed": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → (↑(Set.Iic T) : Type)), StrictMono t → 0 < (↑(t 0) : NNReal) → (↑(t (Fin.last n)) : NNReal) = T → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i) = c) → ∀ (κ : (↑(Set.Iic T) : Type) → ℝ), (∀ (s : (↑(Set.Iic T) : Type)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s : NNReal) (κ s) = c) → ∀ (ε : ℝ), 0 < ε → ∃ M ∈ AmericanCallFullSurfaceMinimaxFactor.classC σ T, ∀ (τ : M.Ω → (↑(Set.Iic T) : Type)), (MeasureTheory.IsStoppingTime M.filtration fun (ω : M.Ω) => (↑(τ ω) : WithTop (↑(Set.Iic T) : Type))) → (∀ (ω : M.Ω), t 0 ≤ τ ω) → MeasureTheory.Integrable (fun (ω : M.Ω) => max (M.price (τ ω) ω - κ (τ ω)) 0) M.P ∧ ∫ (ω : M.Ω), max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P ≤ c + ε"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+      "statement": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)), StrictMono t → 0 < ↑(t 0) → ↑(t (Fin.last n)) = T → ∀ (X : Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)), X = AmericanCallFullSurfaceMinimaxFactor.classJ σ T ∨ X = AmericanCallFullSurfaceMinimaxFactor.classC σ T → (∀ (k : Fin (n + 1) → ℝ) (c : ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) → IsGLB ((fun (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T) => M.value t k) '' X) c) ∧ IsLeast {F : ENNReal | ∃ (R : (Fin (n + 1) → ℝ) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule R ∧ F = AmericanCallFullSurfaceMinimaxFactor.worstFactor X t R} (ENNReal.ofReal √(↑n + 1)) ∧ (AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule (AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule σ t) ∧ AmericanCallFullSurfaceMinimaxFactor.worstFactor X t (AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule σ t) = ENNReal.ofReal √(↑n + 1)) ∧ AmericanCallFullSurfaceMinimaxFactor.valueSpread X t = ↑n + 1 ∧ ∀ (Ω : Type v) (m : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (W : NNReal → Ω → ℝ) (hW : ∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)), ProbabilityTheory.IsBrownianReal W P → AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule (AmericanCallFullSurfaceMinimaxFactor.blackScholesRule σ t P W hW) ∧ AmericanCallFullSurfaceMinimaxFactor.worstFactor X t (AmericanCallFullSurfaceMinimaxFactor.blackScholesRule σ t P W hW) = ↑n + 1",
+      "statement_sha256": "f225b1e99d372968fc90241d209dd2089df4751f969877b21713ecf13101f064",
+      "statement_typed": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → (↑(Set.Iic T) : Type)), StrictMono t → 0 < (↑(t 0) : NNReal) → (↑(t (Fin.last n)) : NNReal) = T → ∀ (X : Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)), X = AmericanCallFullSurfaceMinimaxFactor.classJ σ T ∨ X = AmericanCallFullSurfaceMinimaxFactor.classC σ T → (∀ (k : Fin (n + 1) → ℝ) (c : ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i) = c) → IsGLB ((fun (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T) => M.value t k) '' X) c) ∧ IsLeast {F : ENNReal | ∃ (R : (Fin (n + 1) → ℝ) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule R ∧ F = AmericanCallFullSurfaceMinimaxFactor.worstFactor X t R} (ENNReal.ofReal √((↑n : ℝ) + 1)) ∧ (AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule (AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule σ t) ∧ AmericanCallFullSurfaceMinimaxFactor.worstFactor X t (AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule σ t) = ENNReal.ofReal √((↑n : ℝ) + 1)) ∧ AmericanCallFullSurfaceMinimaxFactor.valueSpread X t = (↑n : ENNReal) + 1 ∧ ∀ (Ω : Type v) (m : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (W : NNReal → Ω → ℝ) (hW : ∀ (s : NNReal), MeasureTheory.StronglyMeasurable (W s)), ProbabilityTheory.IsBrownianReal W P → AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule (AmericanCallFullSurfaceMinimaxFactor.blackScholesRule σ t P W hW) ∧ AmericanCallFullSurfaceMinimaxFactor.worstFactor X t (AmericanCallFullSurfaceMinimaxFactor.blackScholesRule σ t P W hW) = (↑n : ENNReal) + 1"
+    },
+    {
+      "name": "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths",
+      "statement": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)), StrictMono t → 0 < ↑(t 0) → ↑(t (Fin.last n)) = T → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) → ∀ (κ : ↑(Set.Iic T) → ℝ), (∀ (s : ↑(Set.Iic T)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) (κ s) = c) → ¬∃ (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T), (∀ᵐ (ω : M.Ω) ∂M.P, Continuous fun (s : ↑(Set.Iic T)) => M.price s ω) ∧ ∀ (τ : M.Ω → ↑(Set.Iic T)), (MeasureTheory.IsStoppingTime M.filtration fun (ω : M.Ω) => ↑(τ ω)) → (∀ (ω : M.Ω), t 0 ≤ τ ω) → ∫ (ω : M.Ω), max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c",
+      "statement_sha256": "244127da33ecff0770bb7bcfd3fd29f568e9b07b8b06aa778ef404b4e524125a",
+      "statement_typed": "∀ (σ : ℝ), 0 < σ → ∀ (n : ℕ), 1 ≤ n → ∀ (T : NNReal) (t : Fin (n + 1) → (↑(Set.Iic T) : Type)), StrictMono t → 0 < (↑(t 0) : NNReal) → (↑(t (Fin.last n)) : NNReal) = T → ∀ (k : Fin (n + 1) → ℝ), AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k → ∀ (c : ℝ), (∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i) : NNReal) (k i) = c) → ∀ (κ : (↑(Set.Iic T) : Type) → ℝ), (∀ (s : (↑(Set.Iic T) : Type)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s : NNReal) (κ s) = c) → ¬∃ (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T), (∀ᵐ (ω : M.Ω) ∂M.P, Continuous fun (s : (↑(Set.Iic T) : Type)) => M.price s ω) ∧ ∀ (τ : M.Ω → (↑(Set.Iic T) : Type)), (MeasureTheory.IsStoppingTime M.filtration fun (ω : M.Ω) => (↑(τ ω) : WithTop (↑(Set.Iic T) : Type))) → (∀ (ω : M.Ω), t 0 ≤ τ ω) → ∫ (ω : M.Ω), max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c"
+    }
+  ]
+}

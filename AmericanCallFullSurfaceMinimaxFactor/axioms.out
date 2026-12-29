@@ -1,0 +1,746 @@
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.F_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.R_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.S_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.density_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.le_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.log_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.log_osc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.log_strike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.m_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.m_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.rate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.slope_osc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.η_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.η_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.ρ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.ρ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.ω_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.BlockBounds.ω_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.isProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.martingale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.rightCts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.integral_arrival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.integral_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.integral_loss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.integral_potential_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.markov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsExcursionChain.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.laziness_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.laziness_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.local_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.mesh_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.mesh_le_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.mesh_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.mesh_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.rate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.step_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.step_le_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.steps_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsFineMesh.tanh_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.integral_increment_pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.integral_pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.integral_step_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.mart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.measurable_stepAlg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.step_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsLatticeWalk.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.eq_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.exercise_ceil_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.hasLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.hasLaw_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.integrable_payoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.integral_tail_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.martingale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.measurableSet_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.measurable_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.natural_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.rightCts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.setIntegral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.setIntegral_payoff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.stronglyMeasurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.sum_exercise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.tendsto_ceil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsRightVersion.tendsto_payoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.continuousOn_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.continuousOn_strike' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.continuousOn_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.continuousOn_y' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.eq_of_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.monotoneOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.strictMono_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.strike_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.y_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.IsStrikeCurve.y_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.americanValue_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.americanValue_ne_last_payoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.attainment_with_jumps_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.blackScholesPrice_has_drift_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.blackScholesPrice_time_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.blackScholesRule_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.brownianFiltration_ignores_future' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.brownianFiltration_knows_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.brownian_hypothesis_satisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.bsCall_ne_intrinsic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.bsCall_time_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.bsLaw_one_ne_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.bsLaw_time_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.classC_has_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.classC_ne_classJ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.classJ_ne_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.constant_price_not_fullSurfaceModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.dividend_reduction_nonvacuous' does not depend on any axioms
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.effectiveStrike_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.effectiveStrike_ne_strike' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.elementary_bounds_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.equal_price_curve_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.exerciseValue_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.exerciseValue_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.exercise_at_any_time_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.fullSurfaceModel_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.full_surface_minimax_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.isAdmissible_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.isEuropeanRule_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.isExerciseRule_fixed_date' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.mem_classJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.no_attainment_with_continuous_paths_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.not_isAdmissible_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.not_isAdmissible_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.not_isEuropeanRule_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.not_isExerciseRule_insider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.one_le_worstFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.remainingDividends_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.remainingDividends_excludes_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.rootSumSquareRule_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.rootSumSquareRule_zero_strikes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.valueSpread_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.valueSpread_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.value_ge_european' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.value_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.worstFactor_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.Sanity.worstFactor_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.arrival_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.arrival_mul_loss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.arrival_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.excursionMass_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.excursionMass_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.exists_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.exp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.exp_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.inflow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.inflow_le_arrival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.inflow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.last_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.latticeLaw_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.latticeLaw_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.laziness_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.lossAt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.low_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.mesh_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.moveRate_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.move_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.payoff_le_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.potential_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.potential_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.potential_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.slowMoving_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.slowMoving_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.slowProb_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.slowProb_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.startGain_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.startProb_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.startProb_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.stepNorm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.step_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.steps_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.strike_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.strike_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.sum_excursionMass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.weight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.WalkInput.weight_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.abs_exp_neg_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.abs_lazyChar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.abs_scaledChar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.abs_sqrt_mul_integral_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.add_mills_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.ae_eq_of_rightLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.ae_exists_rightLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.ae_pos_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.americanValue_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bddAbove_exerciseValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bellInt_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bellInt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bell_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bell_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bell_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.blackScholesRule_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.blockStart_le' depends on axioms: [propext, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.blockStart_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.blockStrike_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.blockStrike_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.blockStrike_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_budget_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_error_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_exp_floor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_logDensity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_logDensity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_move_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_riemann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_tail_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_tanh_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_walkError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.block_walkInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_eq_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_eq_priceFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_le_americanValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_le_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_of_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsCall_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.bsLaw_ae_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.card_blockEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.classC_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.comap_pathAlg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.contDiff_bellInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.continuous_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.continuous_lazyChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.countable_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.div_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.dividend_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.downProb_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.dyad_succ_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.dyadicCeil_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.dyadicCeil_le_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.dyadicCeil_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.elementary_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.equal_price_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.eventually_rightFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.excursionDown_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.excursionMass_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.excursionUp_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.excursion_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.excursion_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.excursion_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exerciseValue_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exercise_eq_of_rightVersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exercise_le_of_rightVersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_blockBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_brownian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_continuous_exercise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_continuous_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_continuous_modification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_continuous_modification_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_continuous_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_deep_strikes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_equal_price_setup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_finite_branch_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_floor_and_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_floor_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_grid_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_integer_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_isonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_jump_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_limit_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_model_not_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_near_floor_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_preBrownian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_rightLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_rightVersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_right_regularisation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_strike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_strikeCurve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exists_walkInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.exp_le_bsCall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.gaussian_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.gridPath_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.gridTime_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.gridTime_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.gridTime_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.grid_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasDerivAt_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasDerivAt_bellInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasDerivAt_logStrike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasDerivAt_mills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasDerivAt_priceFn_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasLaw_blackScholesPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasStrictFDerivAt_priceFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.hasSum_latticeLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_at_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_exp_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_id_bsLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_pow_four_bsLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_sq_bsLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integrable_sq_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_at_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_bsLaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_cos_int_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_exp_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_exp_gaussian'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_exp_neg_mul_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_exp_two_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_id_bsLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_sq_bsLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.integral_sq_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.isClosed_centredGaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.isExerciseBound_walkPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.isExerciseRule_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.isExerciseRule_firstAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.isMartingaleLaw_walkPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.isProbabilityMeasure_bsLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.latticeLaw_charFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.latticeLaw_eq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.latticeLaw_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.latticeLaw_eq_zero_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.latticeLaw_local_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.latticeLaw_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.lattice_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.lattice_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.le_upProb_add_downProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.le_watchTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.lintegral_gridUpcrossings_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.lt_blockStart_add' depends on axioms: [propext, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.lt_dyadicCeil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.lt_stepCount_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.martingale_blackScholesPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.martingale_gridPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.measurableSet_gridEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.measurable_bsMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.measurable_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.measurable_scaledChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.measurable_walkPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.measurable_walkPath_stepAlg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.measurePreserving_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.millsChain_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.millsChain_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.millsChain_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.mills_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.mills_convexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.mills_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.mills_mul_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.mills_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.mills_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.moveMean_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.mul_logDensity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.normal_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.not_all_exercise_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.ofReal_le_of_forall_eps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.one_sub_le_bsCall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.overlap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.overlap_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.pathAlg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.pathAlg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.pathLaws_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.payoff_firstAbove_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.pos_of_deriv_pos_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.priceFn_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.price_mem_Ioo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.rightFilter_neBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.rootSumSquare_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.sqrt_bsLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.sqrt_mul_integral_lazyChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.stayProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.stepCount_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.stepCount_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.stepNorm_den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.stepNorm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.stepNorm_pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.strikeCurve_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.strike_log_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.sum_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.sum_latticeLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.sum_latticeLaw_mul_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.sum_latticeLaw_mul_zpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.sum_latticeLaw_mul_zpow_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_bellInt_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_cosh_sub_one_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_dyadicCeil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_dyadicCeil_rightFilter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_integral_abs_scaledChar_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_integral_bsLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_one_add_pow_of_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_pow_mul_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_scaledChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_setIntegral_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_stepCount_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.tendsto_stepRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.toyProcess_stronglyMeasurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.upProb_add_downProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.upProb_add_downProb_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.upProb_add_stayProb_add_downProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.upProb_exp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.upProb_mul_add_downProb_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.upProb_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.upcrossings_of_frequently' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.walk_tendsto_bsLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.watchTime_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.watchTime_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.watchTime_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.watchTime_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.weakLimit_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanCallFullSurfaceMinimaxFactor.weakLimit_tendsto_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

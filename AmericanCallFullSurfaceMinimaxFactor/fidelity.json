@@ -1,0 +1,436 @@
+{
+  "schema_version": 2,
+  "discipline": "econ-finance",
+  "sources_sha256": "85c2e1fbc9a4afe36915bf7ec334bc547c962dc1b242a6aaa463f25cf8ad0b3e",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 422,
+    "specification_definitions": 19,
+    "compared_theorems": 7,
+    "supporting": 415,
+    "note": "AmericanCallFullSurfaceMinimaxFactor/Verify.lean issues 422 standalone #print axioms queries covering the 7 compared theorems of Challenge.lean and 415 supporting declarations (47 Sanity theorems and 368 internal theorems and Prop-valued structure projections). The 19 specification definitions in Challenge.lean and Defs.lean (29 comparator definition and projection entries) and other value-level helper definitions do not have standalone #print axioms queries in Verify.lean, though any axioms they depend on are transitively checked by the 422 queried theorems."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "With n cash dividends the American price can still vary by a factor arbitrarily close to n+1, even if the stock price jumps only by the dividends. [Theorem context: For every positive volatility, every n >= 1 and all dates 0 < t_1 < ... < t_{n+1} = T, both for the class of all models and for the class of models with continuous paths. Strike vectors are admissible, that is 0 < k_1 < ... < k_{n+1}, and worst cases and suprema are over all of them. The infimum of the American value is the common European price when the n+1 European prices are equal. The least worst-case factor of a European-only rule is the square root of n+1, and the root-sum-square attains it. The supremum of the ratio of two American values of one call is n+1. The Black-Scholes American price has the factor n+1.]",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+      "lean_statement_sha256": "f225b1e99d372968fc90241d209dd2089df4751f969877b21713ecf13101f064",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.full_surface_minimax_nonvacuous",
+      "justification": "Part 4 of full_surface_minimax proves valueSpread X t = (n : ENNReal) + 1 for both X = classJ σ T and X = classC σ T, for every σ > 0, n ≥ 1, and 0 < t 0 < ... < t n = T. In classC every sample path of M is continuous on [0, T], so the dividend-adjusted stock price jumps only at the cash dividend dates, and the supremum ratio of American values over admissible strike vectors and pairs of models equals n + 1. All denominators are positive by elementary_bounds, and no cited external theorem is assumed."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "min over P of F_X(P) = sqrt(n+1), and the minimum is attained by P_2. [Theorem context: For every positive volatility, every n >= 1 and all dates 0 < t_1 < ... < t_{n+1} = T, both for the class of all models and for the class of models with continuous paths. Strike vectors are admissible, that is 0 < k_1 < ... < k_{n+1}, and worst cases and suprema are over all of them. The infimum of the American value is the common European price when the n+1 European prices are equal. The least worst-case factor of a European-only rule is the square root of n+1, and the root-sum-square attains it. The supremum of the ratio of two American values of one call is n+1. The Black-Scholes American price has the factor n+1.]",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+      "lean_statement_sha256": "f225b1e99d372968fc90241d209dd2089df4751f969877b21713ecf13101f064",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.full_surface_minimax_nonvacuous",
+      "justification": "Parts 2 and 3 of full_surface_minimax prove that ENNReal.ofReal (Real.sqrt ((n : ℝ) + 1)) is the least element (IsLeast) of {F : ENNReal | ∃ R, IsEuropeanRule R ∧ F = worstFactor X t R} and that rootSumSquareRule σ t satisfies IsEuropeanRule and attains worstFactor X t (rootSumSquareRule σ t) = ENNReal.ofReal (Real.sqrt ((n : ℝ) + 1)), for both X = classJ σ T and X = classC σ T. Taking worstFactor in ENNReal assigns ∞ to unbounded rules rather than a real-sSup default of 0, and IsEuropeanRule matches any positive function of admissible strike vectors k as stated in the informal claim ledger. No cited external theorem is assumed."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "If k is admissible and c_1 = ... = c_{n+1} = c, then the infimum of A over models in X equals c. [Theorem context: For every positive volatility, every n >= 1 and all dates 0 < t_1 < ... < t_{n+1} = T, both for the class of all models and for the class of models with continuous paths. Strike vectors are admissible, that is 0 < k_1 < ... < k_{n+1}, and worst cases and suprema are over all of them. The infimum of the American value is the common European price when the n+1 European prices are equal. The least worst-case factor of a European-only rule is the square root of n+1, and the root-sum-square attains it. The supremum of the ratio of two American values of one call is n+1. The Black-Scholes American price has the factor n+1.]",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+      "lean_statement_sha256": "f225b1e99d372968fc90241d209dd2089df4751f969877b21713ecf13101f064",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.full_surface_minimax_nonvacuous",
+      "justification": "Part 1 of full_surface_minimax proves IsGLB ((fun M => M.value t k) '' X) c for every admissible k and c with bsCall σ (t i) (k i) = c for all i, for both X = classJ σ T and X = classC σ T. Since classC σ T (and hence classJ σ T) is nonempty (classC_nonempty), IsGLB expresses the genuine infimum without sInf default-value degeneracy. No cited external theorem is assumed."
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "F_X(A_BS) = n+1. [Theorem context: For every positive volatility, every n >= 1 and all dates 0 < t_1 < ... < t_{n+1} = T, both for the class of all models and for the class of models with continuous paths. Strike vectors are admissible, that is 0 < k_1 < ... < k_{n+1}, and worst cases and suprema are over all of them. The infimum of the American value is the common European price when the n+1 European prices are equal. The least worst-case factor of a European-only rule is the square root of n+1, and the root-sum-square attains it. The supremum of the ratio of two American values of one call is n+1. The Black-Scholes American price has the factor n+1.]",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+      "lean_statement_sha256": "f225b1e99d372968fc90241d209dd2089df4751f969877b21713ecf13101f064",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.full_surface_minimax_nonvacuous",
+      "justification": "Part 5 of full_surface_minimax proves for every universe v and every standard Brownian motion W (IsBrownianReal W P) with strongly measurable marginals hW that blackScholesRule σ t P W hW satisfies IsEuropeanRule and worstFactor X t (blackScholesRule σ t P W hW) = (n : ENNReal) + 1, for both X = classJ σ T and X = classC σ T. Nonvacuity of the inner Brownian-motion quantifier in every universe is witnessed by Sanity.brownian_hypothesis_satisfiable (via exists_brownian), and brownianFiltration matches the filtration generated by W on [0, T]. No cited external theorem is assumed."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "For every eps > 0 there is a model in C with E[(M_tau - k(tau))^+] <= c + eps for every stopping time tau with values in [t_1, T].",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time",
+      "lean_statement_sha256": "62372c3a499b94a0f7625d3818e0096d5bc6dfecb560b3beb0f68c987f50da92",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.exercise_at_any_time_nonvacuous",
+      "justification": "exercise_at_any_time proves that for every admissible k with equal European prices c, every curve κ matching bsCall σ s (κ s) = c on [t 0, T] (which exists and is unique on [t 0, T] by equal_price_curve), and every ε > 0, there exists M ∈ classC σ T such that for every M.filtration-stopping time τ : M.Ω → Set.Iic T with ∀ ω, t 0 ≤ τ ω, the payoff max (M.price (τ ω) ω - κ (τ ω)) 0 is Bochner-integrable and has integral at most c + ε. The explicit Integrable conjunct rules out Bochner non-integrability default 0. No cited external theorem is assumed."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "There is a model in J in which E[(M_tau - k(tau))^+] = c for every stopping time tau with values in [t_1, T]; in particular A = c.",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps",
+      "lean_statement_sha256": "c1c1c3b961ea6ae5cac04e41ab3a00000a4149456dc0fda0b357475c3b9bf1c8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.attainment_with_jumps_nonvacuous",
+      "justification": "attainment_with_jumps proves that for every admissible k with equal European prices c and every equal-price curve κ on [t 0, T], there exists M ∈ classJ σ T such that ∫ ω, max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c for every M.filtration-stopping time τ in [t 0, T], and M.value t k = c. Because 0 < c follows from 0 < σ, 0 < t 0, and 0 < k 0 (price_mem_Ioo), the equality ∫ ... = c guarantees integrability and rules out Bochner integral default 0. No cited external theorem is assumed."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "No model in C has this property for all such tau.",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths",
+      "lean_statement_sha256": "244127da33ecff0770bb7bcfd3fd29f568e9b07b8b06aa778ef404b4e524125a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.no_attainment_with_continuous_paths_nonvacuous",
+      "justification": "no_attainment_with_continuous_paths proves that there is no FullSurfaceModel σ T with M.P-almost surely continuous sample paths satisfying ∫ ω, max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c for every M.filtration-stopping time τ in [t 0, T]. Because classC requires continuity for every ω, this excludes all of classC (and is strictly stronger). Since 0 < c, any candidate satisfying the equality must have integrable payoffs, so omitting an explicit Integrable conjunct inside the negated existential is logically equivalent. No cited external theorem is assumed."
+    },
+    {
+      "id": "C8",
+      "is_main": false,
+      "informal_statement": "For t in [t_1, T] let k(t) be the unique number with E[(M_t - k(t))^+] = c in full-surface models, so that k(t_i) = k_i.",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.equal_price_curve",
+      "lean_statement_sha256": "17f0a0daa2b65083b73bbc354a6382ca57238c6df9041b3a0dd77e91abe976c8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.equal_price_curve_nonvacuous",
+      "justification": "equal_price_curve proves that for every σ > 0, n : ℕ, T : ℝ≥0, strictly increasing t with 0 < t 0, admissible k, and c with bsCall σ (t i) (k i) = c for all i, every s ∈ Set.Iic T with t 0 ≤ s admits a unique real number x such that bsCall σ s x = c, and any curve κ satisfying bsCall σ s (κ s) = c on [t 0, T] satisfies κ (t i) = k i for every i. It is slightly more general than the setting by dropping the unused 1 ≤ n and t n = T hypotheses. No cited external theorem is assumed."
+    },
+    {
+      "id": "C9",
+      "is_main": false,
+      "informal_statement": "\"Known cash dividends d_1, ..., d_n > 0 are paid at t_1, ..., t_n\", and \"exercise at t_i pays (M_{t_i} - k_i)^+, where k_i = K - (d_i + ... + d_n) for i <= n and k_{n+1} = K. Assume k_1 > 0. The admissible vectors are then exactly all k = (k_1, ..., k_{n+1}) with 0 < k_1 < ... < k_{n+1}.\"",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.dividend_reduction",
+      "lean_statement_sha256": "2611ac4548b3a08cb6f00b9279b11a7ec12673f5368a1ac3c82b609b1f62d928",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "dividend_reduction proves for every n : ℕ both that IsAdmissible k ↔ ∃ K d, (∀ j, 0 < d j) ∧ 0 < effectiveStrike K d 0 ∧ k = effectiveStrike K d and that max (x + remainingDividends d i - K) 0 = max (x - effectiveStrike K d i) 0 for all K, d, i, and x. Witness coverage is inapplicable in the kernel receipt because the sole outer binder n : ℕ is unconstrained (Sanity.dividend_reduction_nonvacuous also exhibits n = 1). No cited external theorem is assumed."
+    },
+    {
+      "id": "C10",
+      "is_main": false,
+      "informal_statement": "\"Put c_i = E[(M_{t_i} - k_i)^+], which is the same number in every full-surface model\", and in the proof \"max c_i <= A <= c_1 + ... + c_{n+1} in every full-surface model.\"",
+      "lean_theorem": "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds",
+      "lean_statement_sha256": "4208a7fca502b994d7cc4108780f39eca0578b5f698ad193aa132f63d34b1727",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanCallFullSurfaceMinimaxFactor.Sanity.elementary_bounds_nonvacuous",
+      "justification": "elementary_bounds proves for every σ > 0, n : ℕ, T : ℝ≥0, strictly increasing t with 0 < t 0, arbitrary real strike vector k, and FullSurfaceModel σ T that ∫ ω, max (M.price (t i) ω - k i) 0 ∂M.P = bsCall σ (t i) (k i), 0 < bsCall σ (t i) (k i), the set of achievable exercise values is BddAbove, bsCall σ (t i) (k i) ≤ M.value t k for every i, and M.value t k ≤ ∑ i, bsCall σ (t i) (k i). It holds without requiring IsAdmissible k, 1 ≤ n, or t n = T. No cited external theorem is assumed."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.americanValue",
+      "kind": "junk_value_api",
+      "justification": "Uses sSup on ℝ. In every theorem invoking americanValue (via FullSurfaceModel.value or blackScholesRule), the set of exercise values is nonempty (via the constant exercise rule isExerciseRule_const) and bounded above (proved explicitly by elementary_bounds, bddAbove_exerciseValue, and blackScholesRule_bounds), so sSup never takes its empty or unbounded default value 0."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps",
+      "kind": "junk_value_api",
+      "justification": "Uses MeasureTheory.integral. Under 0 < σ, 0 < t 0, and IsAdmissible k, price_mem_Ioo gives 0 < c, so the concluded equality ∫ ω, max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c cannot be satisfied by Mathlib's non-integrability default value 0; the proof also establishes integrability directly."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: M.price (τ ω) ω - κ (τ ω) is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice",
+      "kind": "division_operator",
+      "justification": "Divides by the nonzero real constant 2 : ℝ in σ ^ 2 * ((s : ℝ≥0) : ℝ) / 2; division by zero cannot occur."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: σ * W (s : ℝ≥0) ω - σ ^ 2 * ((s : ℝ≥0) : ℝ) / 2 is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsCall",
+      "kind": "junk_value_api",
+      "justification": "Uses MeasureTheory.integral over bsLaw σ s. The integrand y ↦ max (y - x) 0 is always integrable with respect to bsLaw σ s (proved in Surface.lean as integrable_payoff), so the Bochner integral never defaults to 0 for non-integrability."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsCall",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: y - x is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsLaw",
+      "kind": "division_operator",
+      "justification": "Divides by the nonzero real constant 2 : ℝ in σ ^ 2 * s / 2; division by zero cannot occur."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsLaw",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: σ * x - σ ^ 2 * s / 2 is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.dividend_reduction",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: both subtractions x + remainingDividends d i - K and x - effectiveStrike K d i are in ℝ, not ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.effectiveStrike",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: K - remainingDividends d i is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds",
+      "kind": "junk_value_api",
+      "justification": "Uses MeasureTheory.integral for M.price (t i). Because M.law (t i) gives HasLaw (M.price (t i)) (bsLaw σ (t i)) M.P, integral_payoff proves both integrability and equality with bsCall σ (t i) (k i), blocking non-integrability default 0."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: M.price (t i) ω - k i is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.exerciseValue",
+      "kind": "junk_value_api",
+      "justification": "Uses MeasureTheory.integral. In any FullSurfaceModel or Black-Scholes model with StrictMono t and IsExerciseRule 𝓕 t ν, the stopped payoff is measurable and dominated by ∑ i, max (M (t i) ω - k i) 0, which is integrable via integral_payoff, so the Bochner integral never defaults to 0 on non-integrable functions in the theorems."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.exerciseValue",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: M (t (ν ω)) ω - k (ν ω) is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time",
+      "kind": "junk_value_api",
+      "justification": "Uses MeasureTheory.integral. The conclusion explicitly conjuncts Integrable (fun ω => max (M.price (τ ω) ω - κ (τ ω)) 0) M.P together with the upper bound ≤ c + ε, directly preventing Bochner non-integrability default 0."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: M.price (τ ω) ω - κ (τ ω) is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+      "kind": "junk_value_api",
+      "justification": "Uses Real.sqrt at (n : ℝ) + 1. Since n : ℕ (and 1 ≤ n), the argument is at least 2 > 0, so Real.sqrt never receives a negative input."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths",
+      "kind": "junk_value_api",
+      "justification": "Uses MeasureTheory.integral inside a negated existential. Since 0 < c follows from 0 < σ, 0 < t 0, and IsAdmissible k, any model satisfying ∫ ω, max (M.price (τ ω) ω - κ (τ ω)) 0 ∂M.P = c must have integrable payoffs, so negating with or without an explicit Integrable conjunct is logically equivalent."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths",
+      "kind": "nat_truncating_sub",
+      "justification": "False positive from the static scanner: M.price (τ ω) ω - κ (τ ω) is subtraction in ℝ, not truncating subtraction on ℕ."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule",
+      "kind": "junk_value_api",
+      "justification": "Uses Real.sqrt on ∑ i, bsCall σ (t i : ℝ≥0) (k i) ^ 2, a finite sum of squares in ℝ, which is always nonnegative (and strictly positive under 0 < σ and 0 < t 0), so Real.sqrt never evaluates on a negative number."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+      "kind": "division_operator",
+      "justification": "Divides M.value t k by M'.value t k in ℝ. Under the hypotheses of full_surface_minimax (0 < σ, StrictMono t, 0 < t 0), elementary_bounds yields 0 < bsCall σ (t 0) (k 0) ≤ M'.value t k for every M', so division by zero never occurs in the theorem."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+      "kind": "junk_value_api",
+      "justification": "Uses iSup in the complete lattice ℝ≥0∞, where unbounded suprema equal ⊤ rather than 0. Under full_surface_minimax, both IsAdmissible and X ∈ {classJ σ T, classC σ T} are nonempty (classC_nonempty, Sanity.valueSpread_ne_zero), so the index set is never empty."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+      "kind": "division_operator",
+      "justification": "Divides R k by M.value t k and M.value t k by R k in ℝ. Under full_surface_minimax, IsEuropeanRule R gives 0 < R k on admissible k and elementary_bounds gives 0 < M.value t k for every M, so neither denominator is ever zero."
+    },
+    {
+      "declaration": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+      "kind": "junk_value_api",
+      "justification": "Uses iSup in the complete lattice ℝ≥0∞, so unbounded rules evaluate to ⊤ instead of a default 0. Under full_surface_minimax, both IsAdmissible and X ∈ {classJ σ T, classC σ T} are nonempty (Sanity.one_le_worstFactor, Sanity.worstFactor_ne_zero), so the index set is never empty."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.bsLaw",
+      "discipline": "econ-finance",
+      "canonical_reference": "Fischer Black and Myron Scholes, \"The Pricing of Options and Corporate Liabilities\", Journal of Political Economy 81(3) (1973), 637-654; stated in the Setting section of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the pushforward of gaussianReal 0 s under x ↦ Real.exp (σ * x - σ ^ 2 * s / 2). The definition itself imposes no hypothesis on σ : ℝ (0 < σ is assumed in theorems such as elementary_bounds and full_surface_minimax); when s = 0, gaussianReal 0 0 is Measure.dirac 0, yielding Measure.dirac 1."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.bsCall",
+      "discipline": "econ-finance",
+      "canonical_reference": "Fischer Black and Myron Scholes, \"The Pricing of Options and Corporate Liabilities\", Journal of Political Economy 81(3) (1973), 637-654; stated in the Setting section of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the Bochner integral ∫ y, max (y - x) 0 ∂(bsLaw σ s) for arbitrary σ : ℝ, s : ℝ≥0, and x : ℝ. The definition itself assumes nothing about σ or x (0 < σ and 0 < s are assumed in theorems such as elementary_bounds and equal_price_curve); in Mathlib the Bochner integral would default to 0 if the integrand were not integrable, while integrability against bsLaw σ s is proved in integrable_payoff."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section, Models).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure parameterized by σ : ℝ and T : ℝ≥0 bundling a sample space Ω : Type u, measurable space mΩ, probability measure P (isProb), filtration : Filtration (Set.Iic T) mΩ, process price : Set.Iic T → Ω → ℝ, Martingale price filtration P, pointwise right-continuity rightCts on Set.Iic T (without requiring left limits), and law : ∀ s : Set.Iic T, HasLaw (price s) (bsLaw σ s) P. The structure itself imposes no hypothesis on σ or T (0 < σ is assumed in theorems such as elementary_bounds and full_surface_minimax) and does not add pointwise nonnegativity or pointwise price 0 ω = 1 fields."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.classJ",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section, Models).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines Set.univ as a subset of FullSurfaceModel σ T for arbitrary σ : ℝ and T : ℝ≥0, imposing no additional path-regularity or parameter hypotheses (0 < σ is assumed in theorems such as full_surface_minimax and attainment_with_jumps)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.classC",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section, Models).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines {M : FullSurfaceModel σ T | ∀ ω : M.Ω, Continuous fun s : Set.Iic T => M.price s ω}, requiring continuity of s ↦ M.price s ω on Set.Iic T for every ω : M.Ω. The definition itself imposes no hypothesis on σ : ℝ or T : ℝ≥0 (0 < σ is assumed in theorems such as full_surface_minimax and exercise_at_any_time)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.remainingDividends",
+      "discipline": "econ-finance",
+      "canonical_reference": "Robert C. Merton, \"Theory of Rational Option Pricing\", The Bell Journal of Economics and Management Science 4(1) (1973), 141-183 (Section 5); stated in the Setting section of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines ∑ j : Fin n, if i ≤ j.castSucc then d j else 0 for any n : ℕ, d : Fin n → ℝ, and i : Fin (n + 1), summing d j over indices j with i ≤ j.castSucc (yielding 0 at i = Fin.last n). The definition itself assumes nothing about n or the sign of d j (positivity 0 < d j is stated in dividend_reduction)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.effectiveStrike",
+      "discipline": "econ-finance",
+      "canonical_reference": "Robert C. Merton, \"Theory of Rational Option Pricing\", The Bell Journal of Economics and Management Science 4(1) (1973), 141-183 (Section 5); stated in the Setting section of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines K - remainingDividends d i in ℝ for any n : ℕ, K : ℝ, d : Fin n → ℝ, and i : Fin (n + 1). The definition itself assumes nothing about n, K, or d (0 < d j and 0 < effectiveStrike K d 0 appear in dividend_reduction)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.IsAdmissible",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on k : Fin (n + 1) → ℝ asserting 0 < k 0 ∧ StrictMono k. The definition itself imposes no lower bound on n : ℕ (for n = 0, StrictMono k holds vacuously; 1 ≤ n is assumed in theorems such as full_surface_minimax and exercise_at_any_time)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.IsExerciseRule",
+      "discipline": "econ-finance",
+      "canonical_reference": "Ioannis Karatzas and Steven E. Shreve, Brownian Motion and Stochastic Calculus, 2nd ed., Springer (1991), Chapter 1, Section 1.2; stated in the Setting section (Values) of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on a filtration 𝓕 : Filtration (Set.Iic T) m, date tuple t : Fin (n + 1) → Set.Iic T, and index map ν : Ω → Fin (n + 1) asserting IsStoppingTime 𝓕 (fun ω => ((t (ν ω) : Set.Iic T) : WithTop (Set.Iic T))). The definition itself imposes no monotonicity or injectivity hypothesis on t (StrictMono t is assumed in theorems such as elementary_bounds and full_surface_minimax)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.exerciseValue",
+      "discipline": "econ-finance",
+      "canonical_reference": "Ioannis Karatzas, \"On the Pricing of American Options\", Applied Mathematics and Optimization 17(1) (1988), 37-60; stated in the Setting section (Values) of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the Bochner integral ∫ ω, max (M (t (ν ω)) ω - k (ν ω)) 0 ∂P for arbitrary P, M, t, k, and ν. The definition itself imposes no probability-measure, measurability, stopping-time, or integrability hypotheses, and in Mathlib the Bochner integral evaluates to 0 if the integrand is not integrable (integrability for full-surface models is established in elementary_bounds via integral_payoff)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.americanValue",
+      "discipline": "econ-finance",
+      "canonical_reference": "Ioannis Karatzas, \"On the Pricing of American Options\", Applied Mathematics and Optimization 17(1) (1988), 37-60 (Section 4); stated in the Setting section (Values) of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines sSup {a | ∃ ν : Ω → Fin (n + 1), IsExerciseRule 𝓕 t ν ∧ a = exerciseValue P M t k ν} in ℝ for arbitrary 𝓕, P, M, t, and k. The definition itself carries no hypotheses ensuring boundedness above, and in Lean sSup on ℝ returns 0 if the set is empty or unbounded above (BddAbove for a FullSurfaceModel under 0 < σ, StrictMono t, and 0 < t 0 is proved in elementary_bounds)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel.value",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section, Values), applying the optimal-stopping American option value (Ioannis Karatzas, \"On the Pricing of American Options\", Applied Mathematics and Optimization 17(1) (1988), 37-60) to a FullSurfaceModel.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines americanValue M.filtration M.P M.price t k for a FullSurfaceModel σ T, date tuple t : Fin (n + 1) → Set.Iic T, and strike tuple k : Fin (n + 1) → ℝ. The definition itself imposes no hypotheses on σ, T, n, t, or k (0 < σ, StrictMono t, and 0 < t 0 are assumed in elementary_bounds and full_surface_minimax)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.brownianFiltration",
+      "discipline": "econ-finance",
+      "canonical_reference": "Ioannis Karatzas and Steven E. Shreve, Brownian Motion and Stochastic Calculus, 2nd ed., Springer (1991), Chapter 1, Section 1.2 and Chapter 2, Section 2.5; stated in the Setting section (Values) of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines Filtration.natural (fun s : Set.Iic T => W (s : ℝ≥0)) (fun s => hW (s : ℝ≥0)), the raw natural filtration generated on Set.Iic T by W without completion or right-continuous augmentation. The definition itself assumes only hW : ∀ s, StronglyMeasurable (W s) and does not assume W is a Brownian motion (IsBrownianReal W P is assumed in full_surface_minimax)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice",
+      "discipline": "econ-finance",
+      "canonical_reference": "Fischer Black and Myron Scholes, \"The Pricing of Options and Corporate Liabilities\", Journal of Political Economy 81(3) (1973), 637-654; stated in the Setting section (Values) of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines Real.exp (σ * W (s : ℝ≥0) ω - σ ^ 2 * ((s : ℝ≥0) : ℝ) / 2) for σ : ℝ, W : ℝ≥0 → Ω → ℝ, T : ℝ≥0, s : Set.Iic T, and ω : Ω. The definition itself imposes no hypotheses on σ, W, or T (0 < σ and IsBrownianReal W P are assumed in full_surface_minimax)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.IsEuropeanRule",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section, Pricing rules).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on R : (Fin (n + 1) → ℝ) → ℝ asserting ∀ k, IsAdmissible k → 0 < R k. The definition imposes no condition on R k when ¬ IsAdmissible k, no continuity or measurability assumption on R, and no lower bound on n : ℕ (1 ≤ n is assumed in full_surface_minimax)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section, Pricing rules).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines Real.sqrt (∑ i, bsCall σ (t i : ℝ≥0) (k i) ^ 2) for arbitrary σ : ℝ, T : ℝ≥0, n : ℕ, t : Fin (n + 1) → Set.Iic T, and k : Fin (n + 1) → ℝ. The argument of Real.sqrt is a sum of squares and hence always nonnegative; the definition itself imposes no positivity hypotheses on σ, t, or k (IsEuropeanRule (rootSumSquareRule σ t) under 0 < σ, 1 ≤ n, StrictMono t, 0 < t 0, and t (Fin.last n) = T is proved in full_surface_minimax)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.blackScholesRule",
+      "discipline": "econ-finance",
+      "canonical_reference": "Fischer Black and Myron Scholes, \"The Pricing of Options and Corporate Liabilities\", Journal of Political Economy 81(3) (1973), 637-654, and Robert C. Merton, \"Theory of Rational Option Pricing\", The Bell Journal of Economics and Management Science 4(1) (1973), 141-183; stated in the Setting section (Values) of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines americanValue (brownianFiltration W hW T) P (blackScholesPrice σ W T) t k for σ : ℝ, t : Fin (n + 1) → Set.Iic T, P : Measure Ω, W : ℝ≥0 → Ω → ℝ, hW : ∀ s, StronglyMeasurable (W s), and k : Fin (n + 1) → ℝ. The definition itself assumes only hW and imposes no Brownian-motion, volatility, or date hypotheses (0 < σ, 1 ≤ n, StrictMono t, 0 < t 0, t (Fin.last n) = T, and IsBrownianReal W P are assumed in full_surface_minimax)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Setting section, Pricing rules).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines ⨆ (k : Fin (n + 1) → ℝ) (_ : IsAdmissible k) (M : FullSurfaceModel σ T) (_ : M ∈ X), ENNReal.ofReal (max (R k / M.value t k) (M.value t k / R k)) in ℝ≥0∞. The definition itself imposes no hypotheses on σ, T, n, X, t, or R: Lean real division satisfies x / 0 = 0, ENNReal.ofReal maps nonpositive reals to 0, and ⨆ over an empty index set (such as X = ∅) equals 0; positivity of R k and M.value t k and nonemptiness of X hold under the hypotheses of full_surface_minimax (via IsEuropeanRule R and elementary_bounds)."
+    },
+    {
+      "decl": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (Abstract and Main theorem statement).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines ⨆ (k : Fin (n + 1) → ℝ) (_ : IsAdmissible k) (M : FullSurfaceModel σ T) (_ : M ∈ X) (M' : FullSurfaceModel σ T) (_ : M' ∈ X), ENNReal.ofReal (M.value t k / M'.value t k) in ℝ≥0∞. The definition itself imposes no hypotheses on σ, T, X, n, or t: Lean real division satisfies x / 0 = 0, ENNReal.ofReal maps nonpositive reals to 0, and ⨆ over an empty set X equals 0; positivity of M'.value t k and nonemptiness of X hold under the hypotheses of full_surface_minimax (via elementary_bounds)."
+    }
+  ],
+  "shipped_source_files": 40
+}

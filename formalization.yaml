@@ -1,0 +1,407 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "How closely European prices determine an American call with dividends"
+  description: "An American call on a stock with n>=1 known cash dividends at dates 0<t_1<...<t_n before maturity can be exercised just before a dividend or at maturity. Interest rates are zero. Suppose the stock less unpaid dividends is a mean-1 right-continuous martingale in the exercise filtration, and all European prices match Black-Scholes with volatility sigma>0. Over all effective strikes 0<k_1<...<k_{n+1}, two such models can give American prices with ratio arbitrarily close to n+1, even if the stock jumps only by dividends. The best worst-case factor for a rule based on European prices is sqrt(n+1), attained by the root-sum-square of the n+1 European prices. The Black-Scholes American price has the factor n+1. If such strikes have equal European prices c, the American price has infimum c. With other jumps it is attained, even for exercise at any time from t_1 on at the strike with European price c. Without them this stronger property fails, but holds up to any positive error. Lean proves all 7 compared theorems. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/sharp-sqrt-n-1-guarantee-for-american-calls"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["q-fin.MF", "math.PR"]
+  msc2020: ["91G20", "60G44", "60G40"]
+
+sources:
+  - title: "How closely European prices determine an American call with dividends"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25758578"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25758578"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper. The seven compared theorems formalize its results: the factors, exercise at any time and the facts of the setting. Lean states some of them more widely than sources/target.md. For example, equal_price_curve and elementary_bounds include n = 0 and a last exercise date before T, and elementary_bounds is for every vector of real strikes. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/sharp-sqrt-n-1-guarantee-for-american-calls."
+  - title: "Constructive Model-Free Lower Bound for Bermudan Options"
+    authors:
+      - "Timur Misirpashayev"
+    id: "https://arxiv.org/abs/2611.38922"
+    type: paper
+    location: "arXiv:2611.38922"
+    relationship: background
+    author_endorsement: n/a
+    note: "Lower bounds when only the laws at the exercise dates are fixed and exercise depends only on the prices at these dates. Restricting a full-surface model to the exercise dates gives a martingale coupling of these laws, and every rule that uses only these prices is an exercise rule of the model. So the lower bound there is at most the one here. Attainment in the finite-date problem alone does not establish attainment for the full surface."
+  - title: "Robust Lower Bound for a Canary Call"
+    authors:
+      - "Vladimir Piterbarg"
+    id: "https://ssrn.com/abstract=5510958"
+    type: paper
+    location: "SSRN 5510958"
+    relationship: background
+    author_endorsement: n/a
+    note: "A lower bound from the laws at two dates. The text of the paper was not available for the comparison."
+  - title: "Universal Minimal Measures for Canary Options: Explicit Families and Exact Thresholds"
+    authors:
+      - "Vladimir Piterbarg"
+    id: "https://ssrn.com/abstract=7688081"
+    type: paper
+    location: "SSRN 7688081"
+    relationship: background
+    author_endorsement: n/a
+    note: "A companion to SSRN 5510958 on when one martingale measure attains the lower bounds of many two-date options at once. The text of the paper was not available for the comparison."
+  - title: "Calibration of Derivative Pricing Models: a Multi-Agent Reinforcement Learning Perspective"
+    authors:
+      - "Nelson Vadori"
+    id: "https://arxiv.org/abs/2203.06865"
+    type: paper
+    location: "arXiv:2203.06865"
+    relationship: background
+    author_endorsement: n/a
+    note: "Studies low Bermudan prices under calibration to all European calls by heuristic reasoning and learned volatilities, without a theorem on the infimum."
+  - title: "Model uncertainty and the pricing of American options"
+    authors:
+      - "David Hobson"
+      - "Anthony Neuberger"
+    id: "https://doi.org/10.1007/s00780-016-0314-2"
+    type: paper
+    location: "Finance and Stochastics 21 (2017), 285-329, doi:10.1007/s00780-016-0314-2"
+    relationship: background
+    author_endorsement: n/a
+    note: "The highest price of an American option given European prices. The preprint arXiv:1604.02269 has the title On the value of being American."
+  - title: "Bounds on the American option"
+    authors:
+      - "Anthony Neuberger"
+    id: "Neuberger-Warwick-2007"
+    type: paper
+    location: "Working paper, University of Warwick, 2007"
+    relationship: background
+    author_endorsement: n/a
+    note: "An earlier version of the work of Hobson and Neuberger on upper bounds."
+  - title: "Robust bounds for the American put"
+    authors:
+      - "David Hobson"
+      - "Dominykas Norgilas"
+    id: "https://doi.org/10.1007/s00780-019-00385-4"
+    type: paper
+    location: "Finance and Stochastics 23 (2019), 359-395, Zbl 1411.91558"
+    relationship: background
+    author_endorsement: n/a
+    note: "The highest price of an American put given European prices."
+  - title: "Model-independent upper bounds for the prices of Bermudan options with convex payoffs"
+    authors:
+      - "David Hobson"
+      - "Dominykas Norgilas"
+    id: "https://arxiv.org/abs/2503.13328"
+    type: paper
+    location: "arXiv:2503.13328"
+    relationship: background
+    author_endorsement: n/a
+    note: "Upper bounds from the laws at two dates."
+  - title: "Sharp upper bounds for Bermudan puts from European option smiles"
+    authors:
+      - "Sven Karbach"
+    id: "https://arxiv.org/abs/2612.26498"
+    type: paper
+    location: "arXiv:2612.26498"
+    relationship: background
+    author_endorsement: n/a
+    note: "The highest price of a Bermudan put given the European prices at its exercise dates."
+  - title: "Optimal exercise decision of American options under model uncertainty"
+    authors:
+      - "Tongseok Lim"
+    id: "https://arxiv.org/abs/2310.14473"
+    type: paper
+    location: "arXiv:2310.14473"
+    relationship: background
+    author_endorsement: n/a
+    note: "An upper bound for options with two exercise dates."
+  - title: "Robust bounds for American fixed-strike lookback puts"
+    authors:
+      - "Yongqing Xu"
+    id: "https://arxiv.org/abs/2611.30980"
+    type: paper
+    location: "arXiv:2611.30980"
+    relationship: background
+    author_endorsement: n/a
+    note: "The highest price of a lookback put given finitely many laws."
+  - title: "Robust Pricing and Hedging of American Options in Continuous Time"
+    authors:
+      - "Ivan Guo"
+      - "Jan Obłój"
+    id: "https://arxiv.org/abs/2510.05463"
+    type: paper
+    location: "arXiv:2510.05463"
+    relationship: background
+    author_endorsement: n/a
+    note: "Duality between superhedging and the highest model price."
+  - title: "Fake Exponential Brownian Motion"
+    authors:
+      - "David G. Hobson"
+    id: "https://arxiv.org/abs/1210.1391"
+    type: paper
+    location: "arXiv:1210.1391"
+    relationship: background
+    author_endorsement: n/a
+    note: "Continuous martingales other than geometric Brownian motion with the same laws at all times. No exercise value is studied."
+  - title: "Faking Brownian motion with continuous Markov martingales"
+    authors:
+      - "Mathias Beiglböck"
+      - "George Lowther"
+      - "Gudmund Pammer"
+      - "Walter Schachermayer"
+    id: "https://arxiv.org/abs/2109.12927"
+    type: paper
+    location: "arXiv:2109.12927"
+    relationship: background
+    author_endorsement: n/a
+    note: "A continuous Markov martingale with Brownian laws at all times that is not strongly Markov."
+  - title: "Mimicking martingales"
+    authors:
+      - "David Hobson"
+    id: "https://arxiv.org/abs/1505.03709"
+    type: paper
+    location: "arXiv:1505.03709"
+    relationship: background
+    author_endorsement: n/a
+    note: "Pure-jump martingales with given laws at all times."
+  - title: "Fitting Martingales To Given Marginals"
+    authors:
+      - "George Lowther"
+    id: "https://arxiv.org/abs/0808.2319"
+    type: paper
+    location: "arXiv:0808.2319"
+    relationship: background
+    author_endorsement: n/a
+    note: "A unique fit of given laws by a martingale in a class of strong Markov processes."
+  - title: "Shadow martingales - a stochastic mass transport approach to the peacock problem"
+    authors:
+      - "Martin Brückerhoff"
+      - "Martin Huesmann"
+      - "Nicolas Juillet"
+    id: "https://arxiv.org/abs/2006.10478"
+    type: paper
+    location: "arXiv:2006.10478, https://doi.org/10.1214/22-EJP846"
+    relationship: background
+    author_endorsement: n/a
+    note: "Martingales with prescribed marginals for which the evolutions of specified initial submeasures are minimal in convex order."
+  - title: "On the optimal stopping values induced by general dependence structures"
+    authors:
+      - "Alfred Müller"
+      - "Ludger Rüschendorf"
+    id: "https://doi.org/10.1239/jap/1005091031"
+    type: paper
+    location: "Journal of Applied Probability 38 (2001), 672-684, Zbl 1002.60033"
+    relationship: background
+    author_endorsement: n/a
+    note: "Extreme values of optimal stopping over all joint laws with given marginals, without a common martingale. Compared from its abstract."
+  - title: "Robust Pricing and Hedging around the Globe"
+    authors:
+      - "Sebastian Herrmann"
+      - "Florian Stebegg"
+    id: "https://arxiv.org/abs/1707.08545"
+    type: paper
+    location: "arXiv:1707.08545"
+    relationship: background
+    author_endorsement: n/a
+    note: "Superhedging duality for payoffs that include American options when the first and last laws are given. Compared from its abstract."
+  - title: "Backward Monge martingales and the value of history: exact calibration, dynamic decisions and sharp exercise bounds"
+    authors:
+      - "Z. Liu"
+    id: "https://doi.org/10.5281/zenodo.25233825"
+    type: paper
+    location: "doi:10.5281/zenodo.25233825"
+    relationship: background
+    author_endorsement: n/a
+    note: "How much the highest price can fall when the models must be Markov. Compared from its abstract."
+  - title: "Model-independent no-arbitrage conditions on American put options"
+    authors:
+      - "Alexander M. G. Cox"
+      - "Christoph Hoeggerl"
+    id: "https://arxiv.org/abs/1301.5467"
+    type: paper
+    location: "arXiv:1301.5467"
+    relationship: background
+    author_endorsement: n/a
+    note: "The elementary lower bound for an American put is attained when one maturity is given."
+  - title: "On hedging American options under model uncertainty"
+    authors:
+      - "Erhan Bayraktar"
+      - "Yu-Jui Huang"
+      - "Zhou Zhou"
+    id: "https://arxiv.org/abs/1309.2982"
+    type: paper
+    location: "arXiv:1309.2982, https://doi.org/10.1137/140961869"
+    relationship: background
+    author_endorsement: n/a
+    note: "Lower and upper hedging prices with finitely many traded options. Also published as doi:10.1137/140961869."
+  - title: "Existence of a calibrated regime switching local volatility model"
+    authors:
+      - "Benjamin Jourdain"
+      - "Alexandre Zhou"
+    id: "https://arxiv.org/abs/1607.00077"
+    type: paper
+    location: "arXiv:1607.00077, https://doi.org/10.1111/mafi.12231"
+    relationship: background
+    author_endorsement: n/a
+    note: "Calibrated models whose volatility switches at rates that depend on the price. No exercise value is studied. Also published as doi:10.1111/mafi.12231."
+  - title: "Peacocks and associated martingales, with explicit constructions"
+    authors:
+      - "Francis Hirsch"
+      - "Christophe Profeta"
+      - "Bernard Roynette"
+      - "Marc Yor"
+    id: "https://doi.org/10.1007/978-88-470-1908-9"
+    type: book
+    location: "Bocconi & Springer Series (2011), doi:10.1007/978-88-470-1908-9"
+    relationship: background
+    author_endorsement: n/a
+    note: "A book on martingales with given laws. Named as background. The text was not opened."
+  - title: "The pricing of options and corporate liabilities"
+    authors:
+      - "Fischer Black"
+      - "Myron Scholes"
+    id: "https://doi.org/10.1086/260062"
+    type: paper
+    location: "Journal of Political Economy 81 (1973), 637-654, doi:10.1086/260062"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "This package's Lemma 4, in the written proof, uses the Black-Scholes European call formula at unit spot and zero interest. For positive volatility, maturity and strike, bsCall_eq_priceFn derives this special case by Gaussian integration for use in exists_strikeCurve. The paper was identified from its bibliographic record."
+  - title: "Fact and fantasy in the use of options"
+    authors:
+      - "Fischer Black"
+    id: "https://doi.org/10.2469/faj.v31.n4.36"
+    type: paper
+    location: "Financial Analysts Journal 31 (1975), 36-41, doi:10.2469/faj.v31.n4.36"
+    relationship: background
+    author_endorsement: n/a
+    note: "Origin of the rule that prices an American call by the larger of European prices. As Kevin W. Lu describes it for one dividend, the rule subtracts from the spot only the dividends before each expiry. The maximum used here takes all prices in the reduced model, with spot 1 and the reduced strikes, so the prices at the earlier dates can differ. Named from its bibliographic record."
+  - title: "Discrete dividends after maturity adjust the stock and strike prices"
+    authors:
+      - "Kevin W. Lu"
+    id: "https://arxiv.org/abs/2607.24973"
+    type: paper
+    location: "arXiv:2607.24973"
+    relationship: background
+    author_endorsement: n/a
+    note: "Describes Black's rule for one dividend. The spot in each European price is reduced by the dividends before its expiry only."
+  - title: "The sharp worst-case ratio of an American call to Black's approximation over any number of dividends"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://github.com/mathdiscoveries/black-approximation-any-number-dividends"
+    type: paper
+    location: "https://github.com/mathdiscoveries/black-approximation-any-number-dividends"
+    relationship: background
+    author_endorsement: participated
+    note: "Fix a schedule of n ≥ 1 positive dividends with total Δ, initial stock price S and strike K satisfying 0 < Δ < S ≤ K. The least upper bound of the American price divided by the largest European price is n+1 over nonnegative martingale models in which the largest European price is positive. No option price is fixed there, so it does not give the factors above."
+  - title: "Approximating Mills ratio"
+    authors:
+      - "Armengol Gasull"
+      - "Frederic Utzet"
+    id: "https://arxiv.org/abs/1307.3433"
+    type: paper
+    location: "arXiv:1307.3433"
+    relationship: background
+    author_endorsement: n/a
+    note: "Their introduction credits Sampford and Shenton independently for strict convexity of the reciprocal Mills ratio on the nonnegative half-line."
+  - title: "Some inequalities on Mill's ratio and related functions"
+    authors:
+      - "M. R. Sampford"
+    id: "https://doi.org/10.1214/aoms/1177729093"
+    type: paper
+    location: "The Annals of Mathematical Statistics 24 (1953), 130-132, doi:10.1214/aoms/1177729093"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Convexity of the hazard function of the normal law. The package has its own proof, for the function reflected at the origin. mills_convexity proves the inequality that makes its second derivative nonnegative, and mills_tangent uses the convexity for the tangent line inequality. Named from its bibliographic record."
+  - title: "Linear and quasi-linear equations of parabolic type"
+    authors:
+      - "O. A. Ladyženskaja"
+      - "V. A. Solonnikov"
+      - "N. N. Ural'ceva"
+    id: "https://doi.org/10.1090/mmono/023"
+    type: book
+    location: "Translations of Mathematical Monographs 23 (1968), doi:10.1090/mmono/023"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The written proof in sources/proof.md uses classical solutions of a backward parabolic system with zero boundary data to establish the marginal laws of the switching process. Lean does not state this result. It builds the models of exercise_at_any_time by another argument, with lattice walks and weak limits. Named from its bibliographic record."
+  - title: "Formalization of Brownian motion in Lean"
+    authors:
+      - "Rémy Degenne"
+      - "David Ledvinka"
+      - "Etienne Marion"
+      - "Peter Pfaffelhuber"
+    id: "https://arxiv.org/abs/2511.20118"
+    type: paper
+    location: "arXiv:2511.20118"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "An earlier Lean construction of Brownian motion. This package has its own proof that a Brownian motion with continuous paths exists, exists_brownian, and shares no code with it."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "AmericanCallFullSurfaceMinimaxFactor"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "AmericanCallFullSurfaceMinimaxFactor/Verify.lean"
+  sanity_file: "AmericanCallFullSurfaceMinimaxFactor/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 7
+  exact_claims: 10
+  total_claims: 10
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - title: "Formalization of Brownian motion in Lean"
+    id: "https://github.com/RemyDegenne/brownian-motion"
+    relationship: independent
+    note: "A Lean construction of Brownian motion by Rémy Degenne, David Ledvinka, Etienne Marion and Peter Pfaffelhuber, described in arXiv:2511.20118. This package has its own existence proof and shares no code with it."
+
+status:
+  scope: "All 7 compared theorems, without an external hypothesis."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "AI systems wrote the Lean statements and proofs. Lean checks the proofs and reports the axioms of the library theorems."
+      prompting_notes: "The statements were written before the proofs and were not changed afterwards."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The statements follow the source. The models are built by another route than in the written proof: a lattice walk with excursions and weak limits in place of a stochastic differential equation with switching. The exclusion of continuous paths uses optional stopping on finer and finer grids in place of local time. The file sources/lean-proof.md compares the two proofs step by step."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "AmericanCallFullSurfaceMinimaxFactor"
+  theorems:
+    - name: "full_surface_minimax"
+      informal: "For every positive volatility, every n >= 1 and all dates 0 < t_1 < ... < t_{n+1} = T, both for the class of all models and for the class of models with continuous paths. Strike vectors are admissible, that is 0 < k_1 < ... < k_{n+1}, and worst cases and suprema are over all of them. The infimum of the American value is the common European price when the n+1 European prices are equal. The least worst-case factor of a European-only rule is the square root of n+1, and the root-sum-square attains it. The supremum of the ratio of two American values of one call is n+1. The Black-Scholes American price has the factor n+1."
+    - name: "exercise_at_any_time"
+      informal: "For positive volatility, n >= 1, dates 0 < t_1 < ... < t_{n+1} = T and strikes 0 < k_1 < ... < k_{n+1} with equal European prices c, and for every positive error, there is a model with continuous paths in which every stopping time with values in [t_1, T] has an integrable payoff and is worth at most c plus the error against the curve of strikes with European price c on [t_1, T]."
+    - name: "attainment_with_jumps"
+      informal: "For positive volatility, n >= 1, dates 0 < t_1 < ... < t_{n+1} = T and strikes 0 < k_1 < ... < k_{n+1} with equal European prices c, there is a model in which every stopping time with values in [t_1, T] is worth exactly c against the curve of strikes with European price c on [t_1, T]. Its American value for the strikes k is c."
+    - name: "no_attainment_with_continuous_paths"
+      informal: "For positive volatility, n >= 1, dates 0 < t_1 < ... < t_{n+1} = T and strikes 0 < k_1 < ... < k_{n+1} with equal European prices c, no model whose paths are almost surely continuous gives every stopping time with values in [t_1, T] the value c against the curve of strikes with European price c on [t_1, T]."
+    - name: "equal_price_curve"
+      informal: "For positive volatility, dates 0 < t_1 < ... < t_{n+1} <= T and strikes 0 < k_1 < ... < k_{n+1} with equal European prices c, at each time in [t_1, T] exactly one real strike has the European price c, and at the exercise dates it is the given strike."
+    - name: "elementary_bounds"
+      informal: "For positive volatility, dates 0 < t_1 < ... < t_{n+1} <= T and every vector of real strikes, in every model the European prices are those of Black and Scholes and are positive, the exercise values are bounded above, and the American value lies between the largest of them and their sum."
+    - name: "dividend_reduction"
+      informal: "The admissible strike vectors are exactly the vectors of effective strikes of a call on a stock with positive cash dividends and a positive first effective strike."

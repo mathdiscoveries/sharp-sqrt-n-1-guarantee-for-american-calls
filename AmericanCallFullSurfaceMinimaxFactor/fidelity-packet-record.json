@@ -1,0 +1,147 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "465403065d648e461af7cbda58262b946c0da3ea90b5076d2a62c4eb2f71cd27",
+    "lake-manifest.json": "a7b3035c87200ba3a8299ea2434977238e0f55729ab07b6b9fbd5cfd72ac949a",
+    "lakefile.toml": "78fddf2691b2877c971bae070cb0dd560aa925bb65325d53315231435db810d1",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "d2e8f484e3828d153ecef4588b57f7ec32c6fab9a4ca96d16da85031b7c2d406",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.americanValue",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.blackScholesPrice",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsCall",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.bsLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.exerciseValue",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.rootSumSquareRule",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.valueSpread",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanCallFullSurfaceMinimaxFactor.worstFactor",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps": "∃ (σ : ℝ) (_ : 0 < σ) (n : ℕ) (_ : 1 ≤ n) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)) (_ : StrictMono t) (_ : 0 < ↑(t 0)) (_ : ↑(t (Fin.last n)) = T) (k : Fin (n + 1) → ℝ) (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k) (c : ℝ) (_ : ∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) (κ : ↑(Set.Iic T) → ℝ) (_ : ∀ (s : ↑(Set.Iic T)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) (κ s) = c), True",
+      "AmericanCallFullSurfaceMinimaxFactor.dividend_reduction": "∃ (n : ℕ), True",
+      "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds": "∃ (σ : ℝ) (_ : 0 < σ) (n : ℕ) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)) (_ : StrictMono t) (_ : 0 < ↑(t 0)) (k : Fin (n + 1) → ℝ) (M : AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T), True",
+      "AmericanCallFullSurfaceMinimaxFactor.equal_price_curve": "∃ (σ : ℝ) (_ : 0 < σ) (n : ℕ) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)) (_ : StrictMono t) (_ : 0 < ↑(t 0)) (k : Fin (n + 1) → ℝ) (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k) (c : ℝ) (_ : ∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c), True",
+      "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time": "∃ (σ : ℝ) (_ : 0 < σ) (n : ℕ) (_ : 1 ≤ n) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)) (_ : StrictMono t) (_ : 0 < ↑(t 0)) (_ : ↑(t (Fin.last n)) = T) (k : Fin (n + 1) → ℝ) (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k) (c : ℝ) (_ : ∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) (κ : ↑(Set.Iic T) → ℝ) (_ : ∀ (s : ↑(Set.Iic T)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) (κ s) = c) (ε : ℝ) (_ : 0 < ε), True",
+      "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax": "∃ (σ : ℝ) (_ : 0 < σ) (n : ℕ) (_ : 1 ≤ n) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)) (_ : StrictMono t) (_ : 0 < ↑(t 0)) (_ : ↑(t (Fin.last n)) = T) (X : Set (AmericanCallFullSurfaceMinimaxFactor.FullSurfaceModel σ T)) (_ : X = AmericanCallFullSurfaceMinimaxFactor.classJ σ T ∨ X = AmericanCallFullSurfaceMinimaxFactor.classC σ T), True",
+      "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths": "∃ (σ : ℝ) (_ : 0 < σ) (n : ℕ) (_ : 1 ≤ n) (T : NNReal) (t : Fin (n + 1) → ↑(Set.Iic T)) (_ : StrictMono t) (_ : 0 < ↑(t 0)) (_ : ↑(t (Fin.last n)) = T) (k : Fin (n + 1) → ℝ) (_ : AmericanCallFullSurfaceMinimaxFactor.IsAdmissible k) (c : ℝ) (_ : ∀ (i : Fin (n + 1)), AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑(t i)) (k i) = c) (κ : ↑(Set.Iic T) → ℝ) (_ : ∀ (s : ↑(Set.Iic T)), t 0 ≤ s → AmericanCallFullSurfaceMinimaxFactor.bsCall σ (↑s) (κ s) = c), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "AmericanCallFullSurfaceMinimaxFactor.attainment_with_jumps": "c1c1c3b961ea6ae5cac04e41ab3a00000a4149456dc0fda0b357475c3b9bf1c8",
+      "AmericanCallFullSurfaceMinimaxFactor.dividend_reduction": "2611ac4548b3a08cb6f00b9279b11a7ec12673f5368a1ac3c82b609b1f62d928",
+      "AmericanCallFullSurfaceMinimaxFactor.elementary_bounds": "4208a7fca502b994d7cc4108780f39eca0578b5f698ad193aa132f63d34b1727",
+      "AmericanCallFullSurfaceMinimaxFactor.equal_price_curve": "17f0a0daa2b65083b73bbc354a6382ca57238c6df9041b3a0dd77e91abe976c8",
+      "AmericanCallFullSurfaceMinimaxFactor.exercise_at_any_time": "62372c3a499b94a0f7625d3818e0096d5bc6dfecb560b3beb0f68c987f50da92",
+      "AmericanCallFullSurfaceMinimaxFactor.full_surface_minimax": "f225b1e99d372968fc90241d209dd2089df4751f969877b21713ecf13101f064",
+      "AmericanCallFullSurfaceMinimaxFactor.no_attainment_with_continuous_paths": "244127da33ecff0770bb7bcfd3fd29f568e9b07b8b06aa778ef404b4e524125a"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "AmericanCallFullSurfaceMinimaxFactor"
+}

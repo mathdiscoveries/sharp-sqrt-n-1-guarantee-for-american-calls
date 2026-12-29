@@ -1,0 +1,187 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "How closely European prices determine an American call with dividends",
+  "description": "An American call on a stock with n>=1 known cash dividends at dates 0<t_1<...<t_n before maturity can be exercised just before a dividend or at maturity. Interest rates are zero. Suppose the stock less unpaid dividends is a mean-1 right-continuous martingale in the exercise filtration, and all European prices match Black-Scholes with volatility sigma>0. Over all effective strikes 0<k_1<...<k_{n+1}, two such models can give American prices with ratio arbitrarily close to n+1, even if the stock jumps only by dividends. The best worst-case factor for a rule based on European prices is sqrt(n+1), attained by the root-sum-square of the n+1 European prices. The Black-Scholes American price has the factor n+1. If such strikes have equal European prices c, the American price has infimum c. With other jumps it is attained, even for exercise at any time from t_1 on at the strike with European price c. Without them this stronger property fails, but holds up to any positive error. Lean proves all 7 compared theorems. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "American options",
+    "cash dividends",
+    "model uncertainty",
+    "optimal stopping",
+    "martingales with given marginals",
+    "q-fin.MF",
+    "math.PR",
+    "MSC 2020: 91G20",
+    "MSC 2020: 60G44",
+    "MSC 2020: 60G40"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25758578",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/sharp-sqrt-n-1-guarantee-for-american-calls",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2611.38922",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2203.06865",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s00780-016-0314-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2503.13328",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.26498",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2310.14473",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.30980",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2510.05463",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1210.1391",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2109.12927",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1505.03709",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0808.2319",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2006.10478",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s00780-019-00385-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/22-EJP846",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1239/jap/1005091031",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1707.08545",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1301.5467",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1309.2982",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1607.00077",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2511.20118",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1137/140961869",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1111/mafi.12231",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25233825",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-88-470-1908-9",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1086/260062",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2469/faj.v31.n4.36",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/aoms/1177729093",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/mmono/023",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}
