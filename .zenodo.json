@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "How closely European prices determine an American call with dividends",
+  "title": "Sharp sqrt(n+1) guarantee for American calls",
   "description": "An American call on a stock with n>=1 known cash dividends at dates 0<t_1<...<t_n before maturity can be exercised just before a dividend or at maturity. Interest rates are zero. Suppose the stock less unpaid dividends is a mean-1 right-continuous martingale in the exercise filtration, and all European prices match Black-Scholes with volatility sigma>0. Over all effective strikes 0<k_1<...<k_{n+1}, two such models can give American prices with ratio arbitrarily close to n+1, even if the stock jumps only by dividends. The best worst-case factor for a rule based on European prices is sqrt(n+1), attained by the root-sum-square of the n+1 European prices. The Black-Scholes American price has the factor n+1. If such strikes have equal European prices c, the American price has infimum c. With other jumps it is attained, even for exercise at any time from t_1 on at the strike with European price c. Without them this stronger property fails, but holds up to any positive error. Lean proves all 7 compared theorems. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",

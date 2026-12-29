@@ -1,4 +1,4 @@
-# How closely European prices determine an American call with dividends (Lean 4)
+# Sharp sqrt(n+1) guarantee for American calls (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 

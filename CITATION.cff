@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "How closely European prices determine an American call with dividends"
+title: "Sharp sqrt(n+1) guarantee for American calls"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
