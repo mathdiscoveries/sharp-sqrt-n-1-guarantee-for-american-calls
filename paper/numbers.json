@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "quadrature $10^{-1}$",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature $10^{-2}$",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature $10^{-4}$",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature $10^{-8}$",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "two bounds on a grid",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "ratio": "$10^{-1}$ & 0.959 & 1.170 & 1.215\\\\\n$10^{-2}$ & 1.301 & 1.978 & 1.571\\\\\n$10^{-4}$ & 1.825 & 3.730 & 1.898\\\\\n$10^{-8}$ & 2.776 & 8.423 & 1.995\\\\"
+  },
+  "values": {
+    "va": {
+      "auxiliary": false,
+      "key": "va",
+      "note": "Total variance, first date",
+      "ratio": null,
+      "raw": "0.04",
+      "tex": "0.04",
+      "word": null
+    },
+    "vb": {
+      "auxiliary": false,
+      "key": "vb",
+      "note": "Total variance, maturity",
+      "ratio": null,
+      "raw": "0.16",
+      "tex": "0.16",
+      "word": null
+    }
+  }
+}
