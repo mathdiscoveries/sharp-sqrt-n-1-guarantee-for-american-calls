@@ -1,5 +1,7 @@
 # Proof
 
+> This package omits the external script described here.
+
 Notation and the theorem are as in `target.md`. The order is: elementary bounds (1), two facts about the normal
 law (2), the equal-price strike curve (3), a variance budget (4), a construction of continuous models (5-7), which
 gives statements 1 and 4 for both classes since C is contained in J, then statement 5 (8) and statements 2, 3 (9).
@@ -362,7 +364,7 @@ is sqrt(n+1), attained by P_2, and F_X(A_BS) = n+1, for X = J and X = C. This pr
 
 ## Numerical checks
 
-A separate program, which is not in this package, checks the identities used above symbolically. It tests Lemma 1, (2.1) and Lemma 2 on grids in 50-digit arithmetic. It tests
+The external script checks the identities used above symbolically. It tests Lemma 1, (2.1) and Lemma 2 on grids in 50-digit arithmetic. It tests
 (4.1) separately and only in ordinary double precision, with sigma = 1: for 300 sampled pairs (t,k(t)), with t in [0.01,1.5] and
 |log k(t)| <= 3 sqrt(t), and 400 levels z between y and k(t) e^{4 sqrt(t)} for each pair, the ratio of the right side to the left side has to
 exceed 1 - 10^-9. So this is a sampled test with that tolerance.

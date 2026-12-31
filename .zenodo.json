@@ -181,6 +181,26 @@
       "identifier": "10.1090/mmono/023",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://ssrn.com/abstract=5510958",
+      "relation": "references",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://ssrn.com/abstract=7688081",
+      "relation": "references",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2607.24973",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1307.3433",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

@@ -3,6 +3,14 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "3dcdb3953b2918fc03b36146910e9f62bcf45abbb7dc216d87b8d278703670e4",
+      "source_lines": 182,
+      "reader_sha256": "f9f94ad5df023b1a5052374ec47083838cfc4206be2b76a9fcd36dd088a063bd",
+      "reader_lines": 207,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "AmericanCallFullSurfaceMinimaxFactor/BlockBounds.lean",
       "source_sha256": "5e7abc019b87d6cf7914efd3c5fa9fa73cc14944994f0fa6eda2d37919c1cfaf",
       "source_lines": 231,
@@ -991,6 +999,14 @@
       "source_lines": 97,
       "reader_sha256": "bfe9de3b21bfa239962eb05038336ac2c3a2f41b43e7ce374eceb74fb24637a5",
       "reader_lines": 99,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "9e1d5fdb7b7bf780e05957140979c0ecfc033097916114538be4ad5d4fba1d77",
+      "source_lines": 386,
+      "reader_sha256": "c57f8e0def56be7ace32bf833058b54a1b600614c4f2546cb3c018a94c91bf90",
+      "reader_lines": 388,
       "summary": "standalone reader metadata export"
     }
   ]
