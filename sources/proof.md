@@ -115,14 +115,18 @@ at most 1 everywhere, and X_j <= R + 1.
     Gam_j(z,x) = (min(z,x) - y)^+ (X_j - max(z,x))^+ / (X_j - x)
                = (z-y)^+ - [(X_j-y)/(X_j-x)] (z-x)^+ + [(x-y)/(X_j-x)] (z-X_j)^+,
 
-    That_j(t,z) = 2 lam(t) * integral_{k(t)}^infinity chi_j(x) p(t,x) Gam_j(z,x) dx >= 0.
+    That_j(t,z) = 2 lam(t) * integral_{k(t)}^infinity chi_j(x) p(t,x) Gam_j(z,x) dx >= 0,
+
+where the integrand is read as 0 for x outside supp chi_j.
 
 The second form of Gam_j gives, as measures in z,
 
     -(1/2) That_j'' = s_j(t,x) dx - beta_j delta_{y(t)} - alpha_j delta_{X_j},           (5.1)
     s_j(t,x) = lam chi_j(x) p(t,x) (X_j - y)/(X_j - x) 1{x > k(t)} on supp chi_j, and 0 elsewhere,
 
-with nonnegative bounded beta_j(t), alpha_j(t), which vanish, together with That_j and s_j, when X_j <= k(t). In words:
+with nonnegative bounded beta_j(t), alpha_j(t), which vanish, together with That_j and s_j, when X_j <= k(t). On supp chi_j we
+have X_j - x >= Delta > 0, so the quotient is defined and bounded there. The point x = X_j lies outside supp chi_j, so
+s_j(t,X_j) = 0. In words:
 (5.1) is the balance of the unsmoothed tent at a fixed time t. If excursions start at the levels x with density s_j(t,x) and end when
 they reach y(t) or X_j, then That_j(t,.) is the variance they use per unit of time at each level, and beta_j and alpha_j are the
 rates at which they end at y(t) and at X_j. This is only a picture that motivates the choice of That_j. The process of Section 6 is
@@ -243,6 +247,9 @@ so U_j is convex in z. H_j is a tent supported on [y,X_j] with slopes m_j and m_
 vanishes at y and X_j, and satisfies 0 <= H_j <= k - y <= k_{n+1}. For k < x < X_j, H_j(t,x) = (k-y)(X_j-x)/(X_j-y), so
 
     s_j H_j = lam (k-y) chi_j p = (1-eta) k' chi_j p   for x > k.                         (7.2)
+
+Indeed, a point x > k in supp chi_j satisfies k < x < X_j, so the formula for H_j applies. At every other x > k, in particular at
+x = X_j, both s_j and chi_j are 0, and (7.2) reads 0 = 0. If X_j <= k, then no x > k lies in supp chi_j.
 
 As k, y are smooth, k - y >= kappa, and m_j -> 0 as k -> X_j, the U_j are Lipschitz in t, uniformly in z, with a constant C_1
 depending on R, Delta.
