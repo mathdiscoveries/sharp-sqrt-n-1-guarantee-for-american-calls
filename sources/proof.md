@@ -371,7 +371,14 @@ is sqrt(n+1), attained by P_2, and F_X(A_BS) = n+1, for X = J and X = C. This pr
 
 ## Numerical checks
 
-The external script checks the identities used above symbolically. It tests Lemma 1, (2.1) and Lemma 2 on grids in 50-digit arithmetic. It tests
+The external script checks selected identities symbolically, namely: g' = 1 - hg and h'' = hQ in the proof of Lemma 1, starting from h' = -hg;
+1/(k-y) = (1 + g/w)/k in Lemma 2; d_t p = (sigma^2/2)(x^2 p)'', in the variable v = sigma^2 t; the equality of the two forms of Gam_j
+for z > x; the formula for H_j(t,x) for k < x < X_j; and, for these x, the identity s_j H_j = lam (k-y) chi_j p in (7.2), with the common
+factor chi_j p taken out of both sides. The other identities are derived in the text and not checked symbolically, for example (0.1).
+The program compares (3.1) only numerically, in double precision: at the 300 sampled pairs (t,k(t)) described below, the value of k'(t)
+from (3.1) has to agree with a central difference quotient of k(t) within a relative error of 10^-4.
+
+The program tests Lemma 1, (2.1) and Lemma 2 on grids in 50-digit arithmetic. It tests
 (4.1) separately and only in ordinary double precision, with sigma = 1: for 300 sampled pairs (t,k(t)), with t in [0.01,1.5] and
 |log k(t)| <= 3 sqrt(t), and 400 levels z between y and k(t) e^{4 sqrt(t)} for each pair, the ratio of the right side to the left side has to
 exceed 1 - 10^-9. So this is a sampled test with that tolerance.
