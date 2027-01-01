@@ -125,6 +125,8 @@ proof and shares no code with it.
 
 Correction to `sources/litsearch.md`, the entry "Specialization check" under "Outcomes of the restatement searches" and row C1 (Misirpashayev, arXiv:2611.38922). The search conclusions are preserved as originally recorded. Both entries say that the finite-date problem minimizes over a class that contains the full-surface models. This leaves out that its exercise rules see only the prices at the exercise dates, while a full-surface model may carry more information. The comparison itself holds: the prices of a full-surface model at the exercise dates form a martingale coupling of the given laws, every rule based on these prices is an exercise rule of the model, and so the lower bound for finitely many dates is at most the value of every full-surface model.
 
+Correction to `sources/litsearch.md`, the paragraph "Original." under "Restatements". It describes class J as "cadlag". In this package class J (`classJ` in `Challenge.lean`) asks only that every path is right-continuous (`FullSurfaceModel.rightCts`). Left limits are not assumed, and the package does not prove them for the models that it constructs.
+
 ## Verification
 
 ```sh
